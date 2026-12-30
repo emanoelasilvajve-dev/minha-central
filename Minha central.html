@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-pal="rose">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Minha central">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f6ebe8">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAKD0lEQVR4Xu3de1BU1x0H8LO7PJbXIiiSQCIRglWQBCpvEESQlwhKRImJEdvG6bSdTv/oNM0wmc50rEmn00wfaTudGNGYJqOAyShojSYCkoDUICAaTXwARmB5u7wWYXc7eGG5A8u99yxOdM/9fsY/mOXes+P9/fiee88+rsJkMhEAS+wIIUP1zcIHpzC3QPTo/eHYQdFtMI5tHWelaEVBttAcMC80B6A5gB6SA5AcQA/JAUgOoIfkACQH0ENyAJID6CE5AMkB9JAcgOQAekgOQHIAPSQHIDmAHpIDkBxAD8kBSA6gh+QAJAfQQ3IAkgPoITkAyQH0kByA5AB6SA5AcgA9JAcgOYAekgOQHEAPyQFIDqCH5AAkB9BDcgCSA+gpxvVD9HuBLGBaAUwrQA/JAUgOoIfkACQH0FP80m8N/V4gC5hWANMK0ENyAJID6CE5AMkB9JAcgOQAekgOQHIAPSQHIDmAHpIDkBxAD8kBSA6gh+QAJAfQQ3IAkgPoITkAyQH0kByA5AB6SA5AcgA9JAcgOYAekgOQHEDPjn6XR2Z1ytrd/9hrxdObTKY/bdylvdlqxb4W5f3+19HbN1kxWtfttj+m77Rix0dCFtOKQqFI2JX3sI6vi4f7mpzUhzXa40wWzUEIWZOT6rJI81AqEftijr3a8aEM9ZiTS3PYqx1jXsxZeDFU9vZxL21Z+Dg2wba/9ikiNyP/zd9KPNC67t69SdsN4+MSt7eI6hn727V7k7Yt5OkeLbkkByFE47U4NDNpgYc7YdfWBY5gQ2TUHISQxIIF/R0HxqzxWfmsDVV3gZhqjrHhEeHD4RsUGBAZavUhSyyYueTRDw1bPY6tYKo5LpSUix73BF6BqSxdvmxlYrR5lzoJz2XrmGqO84dKjAajcEmCk2KX+PlaUbaEgjyFQsHt2N+ubTpdZcUgtoWp5ui729l89rxwARRK5dqd1CeVzu4a/sLX+fdLjEaDbVXaCkw1ByGksuio6FGIeCHDSeMquhlf7I4cByc194h+aPhCsfj8xQDWmqPlUnNb41Xhwjg6O0XlZUkvnsrOjr/wVVdSLoezUUKYa47J8DhYLFr4+JdzlSqV6GacsKxkjddi7mejwVh1qETijraOteQghDSdruxv1woXxsPH+7m0RInFS+Ctjlw+UyU6ODMYbA6jwVD9wTHRCvEXLQQ8GxXmu2pm4auy6IjoyMxgsDkIIbVHT4yNjAoXadnzQc+EBYsWMnH3zKJqy6UrrQ0iJzQsYbM59IPDdSUnRevEny8sWuL31Kp1MeZfSbkUYgmbzUHI5FKEySiyIBayIcHDx1ugnIm7t5kXvh4sorC/8MXHbHP03mm/8vkXwn/HSpUyfucL823j7K4J35xm/q2U5VfGMNscEhfEovOyHJ2dLBY1Jj97ZuFrcFjKCzeMYbk5bl1sutN8XbhgajeXyK2Zc7dR2dnFvzzzjq/a4jLRl3zZw3JzEEKqDoqvpq99ZatCOfs4hGau1yxdwtV78tr4cCl7tRfFeHM0nDx3r7Nb+CgsftoneH3crG34r+xLWVVjEuPNYd2CWEBk6FPBK2R7BWvGeHMQQmqOnLg/qhf+y/aPeJ7fDfyFr9v1l9uavhbenVXsN8eobvB/x06J1s88jyzx8w2S8cIXH/vNMXlaekh8Qcx8BpqwK898ftp7p735bLVoY7FKFs3R0/rd1Yoa4RJy165OGreI3AzzllKWWRlmSx+kXojKoqNzL0lmicnPNhoM5oWvUd2QlBdoGCaL5CCE3KxruHv1W+FCOrtrUn468xF4KS/tsk0uzfHgHWLiC2Lmsw2J18Bsk1FzNJR/ruvqkVjOxlMVAx1dEjdmlYyawzAxUf2fjyUWUlbv+JqPjJpjckHso+OiC2KESHrFTg7k1Rwj93QXPzktWle5veMLyTGl6mCxyWQS6I/eNvF3CcmEvJKDENLdcudaZa1AdasOFYu+v1AmZNcchJCK+T8yOaobrCsVf2eyTMixOW7U1rdfu2GxwFJewpUPuSyfz/LnnB/Lp8ZWk2NygERoDpiXLX3VJO3XW+sHhwvDLbyz3ApL/Ze9duqwFTvOgq+3BkZgWoF5oTmAiXMO+J4hOQDTCtBDcgCSA+ghOQDJAfSQHIDkAHpIDkByAD0kByA5gB6SA5AcQA/JAUgOoIfkACQH0GPkE28uGreQuMigqB96PuGt8Vw0MT7R26G9drGhpvzMyOAQ/7AEx4RHpyf7+PvZOTgM9vVf/6qxorRssH/AvI3EoTa9ujM6I3m+A/677a9OjI/Tl+PxwkhzbPnZ7sCwkNK/77/+VaOzm2vGrvzgmHAff7/wlIR3C/f1aae+/jyjID8+O31ifPzwvr+0327L+tGO6MyU1bGR+994s/tuB1cZiUPJATvnHDUnzzZVXxgb1fd39ZS+s5+7x5vG02PDS1P3nw4MDYnPTieEfFN/+UbjlRHd4GdHPiGEuC7S5P1qD7/YokNx6s9VF+YW8P+9/fPXjEZjv7bbMDHBQPcwkhwfvPU3fjHGRvVd37U/vSKAEPLk8mXcr2KzNnA/9HZO3Vi0X9ttMpkUCoVvwHK/VStav/6GEElDzSdhy0alUnmu5Ljw98PYCkaaYy6laioUB7p7CSEKheKZoB9wm+mHRrgfjEbj2Khe/eBOTf6rV3LNIToU58S7sz8d6b7EMywprk/bfaniS1spvzB2phU+B7Wjl++T3CM1ZZ8+mDvcHdSO3CP8U0XD9Gmj5xNLLR6puUPNZ+3mTJVKVVF83GgwsNEcbCZHbFaqg1ptMplOv3/0en0TIZM1NhfMyLtrpMEwdQdJR7XaYkXnDmWRi7smPCWhr7PrUiUjsUEIi82xOiYiefvmgZ7eY++8d7Np6h7B9/Vj5qIqeTftUk3PPmN6C/dksTiURfHZafYODucYig3WmkOpVK7Ly16/LefyF3Uf/7PoPq/ew/d09/VjXH7Y2dubC6ya/rl/+nKXIzDUXE6uLlHpyb0d2gaGYmPyILAxOxJCPLy9frL39XVbN50s+ujI2//iOmNleOjrByYvZIxGY8v0+aba1Zn7XysUCvN0c6t55nZMwkPNFZOZ4uiknowNsdsc2xZGzjlCE2Oz97wyNqp/7423Wq9ZvjtCbfmZFWEhhJDF0+eeHt5e3BTTfqu15erUpYqUofgc1OqYjRt6O7SNVSK3dLE5jDRHbFaqo5Pa0Um9Z1/hrBoMDei4R67XN31Z9mlsVmpgWEjAc8Edt1vXb8shZHLGKf7rv817SRmKLyotydnNtfzAh4zFBmvnHKLKD3zYeu3b6PTkHb/5hb2Dva5v4MJ/P6soKdP19Yvua5GdvV1cdlpPe2fTeaEvvrVRtvSdYPA9Y+eEFB46NAfMC80BaA6gh+QAJAfQQ3IAkgPoITkAyQH0kByA5AB6SA5AcgA9JAcgOYDe/wHEn2Av5CJoWgAAAABJRU5ErkJggg==">
+<title>Minha central</title>
+<meta name="claude:search" content="Sistema pessoal para organizar a vida e os estudos, com barra lateral personalizável, busca global e dashboard de comando. Reúne calendário, tarefas, metas, roda da vida, planejamento anual, cronômetro e registro de estudos com gráficos de evolução, caderno de questões com fotos, redações com repertórios por eixo temático, técnica Feynman, leitura de livros e vision board. Visual de planner digital elegante, como Notion ou um bullet journal de luxo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--st1:#ffffff;--st2:#f3cdd3;--bg:#f6ebe8;--side:#fbf8f4;--card:#fffcf8;--wine:#6e1f33;--wine2:#8f3b4f;--olive:#6b6f3a;--pink:#ecd3cf;--soft:#f3e4e0;--ink:#1f1a1b;--mute:#7c6c6d;--line:#ecdcd7;--onw:#fffaf6;--sh:0 1px 2px rgba(80,30,40,.04),0 10px 30px rgba(80,30,40,.07);--ok:#6b6f3a;--mid:#c08a3e;--bad:#a8354b}
+[data-pal=vinho]{--bg:#efe2df;--side:#fbf6f2;--card:#fffaf6;--wine:#5a1428;--wine2:#7d2a40;--pink:#e3c3c0;--soft:#ecdad6;--line:#e4cfca}
+[data-pal=oliva]{--bg:#eeeee3;--side:#fbfaf4;--card:#fffef9;--wine:#5d2a35;--wine2:#7b4450;--olive:#5c6a2e;--pink:#dfe0c8;--soft:#e7e8d8;--line:#e0e0d0;--ok:#5c6a2e}
+[data-pal=noite]{color-scheme:dark;--st1:#2e2125;--st2:#432c33;--bg:#1c1416;--side:#231a1c;--card:#2a1f22;--wine:#c98a98;--wine2:#e0a6b3;--olive:#a7ad6c;--pink:#4a3036;--soft:#36272a;--ink:#f4ebe8;--mute:#b6a3a5;--line:#3c2d30;--onw:#1c1416;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);--ok:#a7ad6c;--mid:#d8a65e;--bad:#e07a8e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip;transition:background .4s}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,34px)}h3{font-size:22px}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.app{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--side);border-right:1px solid var(--line);padding:22px 16px 18px;display:flex;flex-direction:column;gap:14px;z-index:20}
+.yr{display:flex;align-items:center;justify-content:space-between}
+.yr b{font:600 44px/1 "Cormorant Garamond",serif;color:var(--wine)}
+.yr small{display:block;color:var(--mute);font-size:13px}
+.ib{border:0;background:transparent;border-radius:10px;width:36px;height:36px;display:inline-grid;place-items:center;cursor:pointer;color:var(--mute);flex:none}
+.ib:hover{background:var(--soft);color:var(--wine)}
+.ib svg,.ic{width:18px;height:18px;flex:none}
+.srch{position:relative}
+.srch input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px 10px 38px;min-height:44px}
+.srch svg{position:absolute;left:12px;top:13px;width:18px;height:18px;color:var(--mute)}
+#sres{position:absolute;left:0;right:0;top:50px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);max-height:60vh;overflow:auto;z-index:30;padding:6px}
+#sres button{display:flex;gap:10px;width:100%;text-align:left;border:0;background:transparent;padding:9px 10px;border-radius:10px;cursor:pointer;align-items:center}
+#sres button:hover,#sres button:focus{background:var(--soft)}
+#sres small{color:var(--mute);display:block;font-size:12px}
+.grp{display:grid;gap:2px}
+.gh{display:flex;align-items:center;gap:6px;padding:6px 6px;color:var(--mute);font-size:12.5px;font-weight:600;letter-spacing:.02em;cursor:pointer;border-radius:8px;border:0;background:transparent;width:100%;text-align:left;min-height:36px}
+.gh svg{width:14px;height:14px;transition:transform .25s}.gh.open svg.cv{transform:rotate(90deg)}
+.gitems{display:grid;gap:2px;overflow:hidden}
+.nv{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;color:var(--ink);text-decoration:none;min-height:42px;transition:background .2s,color .2s}
+.nv:hover{background:var(--soft)}
+.nv.on{background:var(--wine);color:var(--onw)}
+.nv.on .cnt{background:#ffffff2e;color:var(--onw)}
+.nv .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cnt{font-size:12px;background:var(--soft);color:var(--wine);border-radius:999px;padding:1px 8px;font-weight:600}
+.nv.hid{opacity:.45}
+.edit-row{display:flex;align-items:center;gap:2px}
+.edit-row input{flex:1;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card);font-size:14px;min-height:36px}
+.edit-row .ib{width:30px;height:30px}
+.sfoot{margin-top:auto;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.pals{display:flex;gap:8px;align-items:center}
+.pal{width:28px;height:28px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}
+.pal.on{box-shadow:0 0 0 2px var(--wine)}
+.iconpick{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:var(--sh)}
+.topbar{display:none}
+.scrim{display:none}
+@media(max-width:960px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ aside{position:fixed;left:0;top:0;bottom:0;width:min(300px,86vw);transform:translateX(-105%);transition:transform .35s ease;box-shadow:var(--sh)}
+ aside.open{transform:none}
+ .scrim.on{display:block;position:fixed;inset:0;background:#1f1a1b55;z-index:15}
+ .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10;background:var(--bg);padding:10px 14px;border-bottom:1px solid var(--line)}
+ .topbar b{font:600 22px "Cormorant Garamond",serif}
+}
+</style>
+<div class="app">
+<aside id="side" aria-label="Navegação">
+  <div class="yr"><div><small>Meu ano</small><b id="yrLabel">2027</b></div><div><button class="ib" id="yrPrev" aria-label="Ano anterior"></button><button class="ib" id="yrNext" aria-label="Próximo ano"></button></div></div>
+  <div class="srch"><span id="srchIc"></span><input id="q" type="search" placeholder="Buscar metas, tarefas, livros…" autocomplete="off" aria-label="Busca global"><div id="sres" hidden></div></div>
+  <nav id="navTree"></nav>
+  <div class="sfoot">
+    <div id="addDepBox"></div>
+    <a class="nv" href="#ajustes" id="navAjustes"><span class="ic" id="gearIc"></span><span class="nm">Metas e ajustes</span></a>
+    <button class="nv" id="customize" style="border:0;background:transparent;cursor:pointer;width:100%;text-align:left"><span class="ic" id="editIc"></span><span class="nm" id="customizeTxt">Personalizar barra</span></button>
+    <div class="pals" role="group" aria-label="Paleta de cores"><span style="font-size:13px;color:var(--mute);flex:1">Paleta</span>
+      <button class="pal" data-pal="rose" style="background:linear-gradient(135deg,#ecd3cf 50%,#6e1f33 50%)" aria-label="Rosé"></button>
+      <button class="pal" data-pal="vinho" style="background:linear-gradient(135deg,#e3c3c0 50%,#5a1428 50%)" aria-label="Vinho"></button>
+      <button class="pal" data-pal="oliva" style="background:linear-gradient(135deg,#dfe0c8 50%,#5c6a2e 50%)" aria-label="Oliva"></button>
+      <button class="pal" data-pal="noite" style="background:linear-gradient(135deg,#2a1f22 50%,#c98a98 50%)" aria-label="Noite"></button>
+    </div>
+    <p id="status" style="font-size:12px;color:var(--mute);margin:0">Carregando seus dados…</p>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<style>
+.mainwrap{min-width:0}
+main{max-width:1240px;margin:0 auto;padding:28px clamp(16px,3vw,40px) 80px}
+.page{animation:fadeIn .45s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.ph p{margin:6px 0 0;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--sh)}
+.card.wine{background:var(--wine);color:var(--onw);border-color:transparent}
+.card.wine .mute{color:#f2dcd9}
+.card.olive{background:var(--olive);color:#fbf8f0;border-color:transparent}
+.card.pink{background:var(--pink);border-color:transparent}
+.grid{display:grid;gap:18px}
+.g2{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.mute{color:var(--mute);font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.lbl{font-size:12.5px;color:var(--mute);font-weight:600;letter-spacing:.03em}
+.btn{border:0;border-radius:12px;padding:10px 16px;min-height:44px;background:var(--soft);color:var(--ink);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--wine);color:var(--onw)}.btn.p:hover{background:var(--wine2)}
+.btn.o{background:var(--olive);color:#fbf8f0}
+.btn.g{background:transparent;border:1px solid var(--line)}
+.btn.s{min-height:34px;padding:6px 10px;font-size:14px;border-radius:10px}
+.btn svg{width:16px;height:16px}
+input,select,textarea{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
+textarea{resize:vertical}
+label.f{display:grid;gap:5px;font-size:13px;color:var(--mute);font-weight:500}
+:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.chk{width:22px;height:22px;min-height:22px;accent-color:var(--wine);flex:none;cursor:pointer}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600;background:var(--soft);color:var(--ink)}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--wine2),var(--wine));transition:width .6s ease}
+.bar.ol i{background:linear-gradient(90deg,#8d9150,var(--olive))}
+.empty{color:var(--mute);font-size:14px;padding:12px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+.li{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--bg);transition:background .2s}
+.li:hover{background:var(--soft)}
+.li .t{flex:1}
+.li.done .t .tt{text-decoration:line-through;color:var(--mute)}
+.acts{display:flex;gap:4px;flex:none}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 3px var(--wine)}100%{box-shadow:none}}
+.tabs{display:inline-flex;gap:4px;background:var(--soft);padding:4px;border-radius:14px;flex-wrap:wrap}
+.tabs button{border:0;background:transparent;border-radius:10px;padding:8px 14px;min-height:38px;cursor:pointer;font-weight:600;color:var(--mute)}
+.tabs button.on{background:var(--card);color:var(--wine);box-shadow:var(--sh)}
+.ring{display:grid;place-items:center;position:relative}
+.ring svg{width:100%;height:auto;transform:rotate(-90deg)}
+.ring .rv{position:absolute;text-align:center}
+.ring .rv b{display:block;font:600 30px/1 "Cormorant Garamond",serif}
+.ring .rv span{font-size:12px;color:var(--mute)}
+dialog{border:0;border-radius:22px;padding:0;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(40,10,20,.3);width:min(620px,94vw);max-height:90vh}
+dialog::backdrop{background:#1f1a1b66;backdrop-filter:blur(2px)}
+dialog form{padding:22px;display:grid;gap:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.stripe{border-radius:22px;padding:clamp(18px,4vw,38px);background:repeating-linear-gradient(90deg,var(--st1) 0 32px,var(--st2) 32px 64px);border:1px solid var(--line);box-shadow:var(--sh)}.stripe .in{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,30px);max-width:820px;margin:0 auto;text-align:center;box-shadow:0 6px 24px rgba(80,30,40,.10);border:1px solid var(--line)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--wine);color:var(--onw);padding:12px 18px;border-radius:14px;font-weight:600;display:none;z-index:50;box-shadow:var(--sh)}
+</style>
+<div class="mainwrap">
+  <div class="topbar"><button class="ib" id="menuBtn" aria-label="Abrir menu"></button><b id="topTitle">Minha central</b></div>
+  <main id="main"><div class="page"><h1>Minha central</h1><p class="mute">Carregando…</p></div></main>
+</div>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="dlg"></dialog>
+
+<script>
+{
+/* =============== base =============== */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const parse = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, (m || 1) - 1, d || 1); };
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const today = () => ymd(new Date());
+const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const DS = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const fmtH = m => { m = Math.round(m || 0); const h = Math.floor(m / 60), r = m % 60; return h ? h + 'h' + (r ? pad(r) : '') : r + 'min'; };
+const fmtD = s => s ? parse(s).toLocaleDateString('pt-BR', {day:'2-digit', month:'short'}) : '';
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+const toast = t => { const e = $('#toast'); e.textContent = t; e.style.display = 'block'; clearTimeout(toast.k); toast.k = setTimeout(() => e.style.display = 'none', 2400); };
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+
+/* =============== icons =============== */
+const IC = {
+ home:'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z', cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', tasks:'M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2 2.3-2.2M4 18l1.2 1.2 2.3-2.2',
+ target:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 11a1 1 0 1 0 0 2a1 1 0 1 0 0-2', wheel:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4',
+ map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15', book:'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7', pen:'M4 20h4L19 9l-4-4L4 16zM14 6l4 4',
+ clock:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 7v5l3 2', chart:'M4 20V11M10 20V5M16 20v-7M21 20H3', image:'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6M15.5 8.5h.01',
+ bulb:'M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3', quest:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M9.5 9.2a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01',
+ folder:'M3 6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z', heart:'M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10', brief:'M3 8h18v11H3zM8 8V5h8v3M3 13h18',
+ leaf:'M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19l7-7', star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z', coin:'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v11',
+ user:'M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8M4 21c1-4 4-6 8-6s7 2 8 6', spark:'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6', home2:'M4 20V9l8-5 8 5v11zM10 20v-6h4v6',
+ gear:'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1', search:'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14M20 20l-4-4', plus:'M12 5v14M5 12h14', chev:'M9 6l6 6-6 6', chevl:'M15 6l-6 6 6 6',
+ eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6', eyeoff:'M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6 0 10 6 10 6a17 17 0 0 1-3 3.4M6.6 6.6C3.9 8.3 2 12 2 12s4 7 10 7a9.6 9.6 0 0 0 4.4-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2',
+ up:'M12 19V5M6 11l6-6 6 6', down:'M12 5v14M6 13l6 6 6-6', edit:'M4 20h4L19 9l-4-4L4 16z', trash:'M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3', menu:'M4 7h16M4 12h16M4 17h16', x:'M6 6l12 12M18 6 6 18',
+ camera:'M4 8h4l2-3h4l2 3h4v11H4zM12 10a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7', flower:'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M12 9c0-3 1-5 0-6-1 1 0 3 0 6M15 12c3 0 5 1 6 0-1-1-3 0-6 0M12 15c0 3-1 5 0 6 1-1 0-3 0-6M9 12c-3 0-5-1-6 0 1 1 3 0 6 0', music:'M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+ sun:'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5', plane:'M2 15l20-8-6 14-3-6zM13 15l-3 5', dumbbell:'M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12', play:'M8 5v14l11-7z', pause:'M8 5v14M16 5v14', stop:'M6 6h12v12H6z', flag:'M5 21V4M5 4h11l-2 4 2 4H5'
+};
+const ICON_CHOICES = ['home','cal','tasks','target','wheel','map','book','pen','clock','chart','image','bulb','quest','folder','heart','brief','leaf','star','coin','user','spark','home2','flower','music','sun','plane','dumbbell','flag','camera'];
+const ic = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[n] || IC.folder}"/></svg>`;
+$('#srchIc').outerHTML = ic('search'); $('#gearIc').outerHTML = ic('gear'); $('#editIc').outerHTML = ic('edit');
+$('#yrPrev').innerHTML = ic('chevl'); $('#yrNext').innerHTML = ic('chev'); $('#menuBtn').innerHTML = ic('menu');
+
+/* =============== defaults & state =============== */
+const NAV0 = [
+ {id:'g-central', name:'Central', open:true, items:[
+  {key:'dashboard', name:'Dashboard', icon:'home'}, {key:'calendario', name:'Calendário', icon:'cal'}, {key:'tarefas', name:'Tarefas', icon:'tasks'},
+  {key:'metas', name:'Metas', icon:'target'}, {key:'roda', name:'Roda da vida', icon:'wheel'}, {key:'anual', name:'Planejamento anual', icon:'map'}]},
+ {id:'g-estudos', name:'Estudos', open:true, items:[
+  {key:'estudos', name:'Estudo do dia', icon:'clock'}, {key:'evolucao', name:'Evolução', icon:'chart'}, {key:'questoes', name:'Caderno de questões', icon:'quest'},
+  {key:'redacao', name:'Redação', icon:'pen'}, {key:'feynman', name:'Técnica Feynman', icon:'bulb'}]},
+ {id:'g-vida', name:'Vida', open:true, items:[{key:'leitura', name:'Leitura', icon:'book'}, {key:'vision', name:'Vision board', icon:'image'}]}
+];
+const DEF = {
+ prova:'2027-06-20', year:2027, pal:'rose', metaDia:[10,4,4,4,4,4,10], metaQ:20, quotes:[],
+ subs:[{n:'Matemática',h:7.5,p:true,c:'#7a3e6b'},{n:'Física',h:6.5,p:true,c:'#6e1f33'},{n:'Química',h:6,p:true,c:'#6b6f3a'},{n:'Português',h:3,p:false,c:'#b0656f'},{n:'Literatura',h:1.5,p:false,c:'#9b7a54'},{n:'Redação',h:2.5,p:false,c:'#a8354b'},{n:'Biologia',h:1.5,p:false,c:'#7d8f4e'},{n:'História',h:1.5,p:false,c:'#8d6e63'},{n:'Geografia',h:1.5,p:false,c:'#5f7470'},{n:'Língua estrangeira',h:1,p:false,c:'#c08a3e'}],
+ areas:[{n:'Estudos',c:'#6e1f33'},{n:'Trabalho',c:'#5f7470'},{n:'Saúde',c:'#6b6f3a'},{n:'Pessoal',c:'#c27b86'},{n:'Casa',c:'#8d6e63'},{n:'Finanças',c:'#c08a3e'}],
+ wheelAreas:['Saúde','Estudos','Carreira','Finanças','Família','Relacionamentos','Lazer','Desenvolvimento pessoal'],
+ nav:NAV0
+};
+const COLS = ['logs','events','vision','feynman','tasks','goals','books','questions','essays','eixos','repertorios','months','wheel','pages'];
+const S = {settings: structuredClone(DEF)}; COLS.forEach(c => S[c] = []);
+let db = null, base = null, local = false, assets = null, customizing = false, iconFor = null;
+const ui = {calY:2027, calM:0, selDay:today(), logDay:today(), evoPer:'semana', evoAnchor:new Date(), taskF:'abertas', qF:{sub:'', diff:'', why:'', st:''}, redTab:'redacoes', eixo:null, roda:null, bookF:'todos'};
+{ const t = new Date(); ui.calY = t.getFullYear(); ui.calM = t.getMonth(); }
+
+/* =============== storage =============== */
+const LKEY = 'minha-central-v1';
+const IDB = {
+ open(){ return this.p ||= new Promise((res, rej) => { try { const r = indexedDB.open('minha-central', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); } catch(e){ rej(e); } }); },
+ async get(k){ const d = await this.open(); return new Promise((res, rej) => { const q = d.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); },
+ async set(k, v){ const d = await this.open(); return new Promise((res, rej) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = res; t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); }); }
+};
+function applyLocal(d){ if (!d) return; COLS.forEach(k => { if (Array.isArray(d[k])) S[k] = d[k]; }); if (d.settings) S.settings = mergeSet(d.settings); }
+async function loadLocal(){
+ let d = null; try { d = await IDB.get('state'); } catch(e){}
+ if (!d){ try { d = JSON.parse(localStorage.getItem(LKEY) || 'null'); } catch(e){} }
+ applyLocal(d);
+}
+let saveLT;
+function saveLocal(){ clearTimeout(saveLT); saveLT = setTimeout(async () => {
+ const snap = JSON.parse(JSON.stringify(Object.fromEntries([['settings', S.settings], ...COLS.map(c => [c, S[c]])])));
+ try { await IDB.set('state', snap); try { localStorage.removeItem(LKEY); } catch(e){} }
+ catch(e){ try { localStorage.setItem(LKEY, JSON.stringify(snap)); } catch(e2){ toast('Sem espaço para salvar neste aparelho. Exporte um backup.'); } }
+}, 150); }
+function mergeSet(x){ const s = {...structuredClone(DEF), ...x}; if (!Array.isArray(s.nav) || !s.nav.length) s.nav = structuredClone(NAV0);
+  // garante páginas novas na navegação
+  const keys = new Set(s.nav.flatMap(g => g.items.map(i => i.key)));
+  NAV0.forEach(g0 => g0.items.forEach(it => { if (!keys.has(it.key)){ let g = s.nav.find(g => g.id === g0.id) || s.nav[0]; g.items.push({...it}); } }));
+  return s; }
+async function put(col, obj){
+ if (!obj.id) obj.id = uid();
+ const i = S[col].findIndex(x => x.id === obj.id); if (i >= 0) S[col][i] = obj; else S[col].push(obj);
+ refresh();
+ if (local) return saveLocal();
+ const {id, ...data} = obj;
+ try { await db.doc(base + '/lists/' + col + '/' + id).set(JSON.parse(JSON.stringify(data))); } catch(e){ toast('Não consegui salvar. Tente de novo.'); }
+}
+async function del(col, id){
+ S[col] = S[col].filter(x => x.id !== id); refresh();
+ if (local) return saveLocal();
+ try { await db.doc(base + '/lists/' + col + '/' + id).delete(); } catch(e){ toast('Não consegui apagar.'); }
+}
+let setT;
+function saveSettings(msg){
+ applyPal(); drawSide(); refresh();
+ if (local){ saveLocal(); if (msg) toast(msg); return; }
+ clearTimeout(setT); setT = setTimeout(async () => { try { await db.doc(base + '/settings').set(JSON.parse(JSON.stringify(S.settings))); if (msg) toast(msg); } catch(e){ toast('Não consegui salvar os ajustes.'); } }, 300);
+}
+const getDoc = (col, id) => S[col].find(x => x.id === id);
+function confirmDel(txt, fn){ openDlg(`<h3>Apagar?</h3><p>${esc(txt)}</p><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Apagar</button></div>`, () => { fn(); return true; }); }
+
+/* =============== helpers =============== */
+const sub = n => S.settings.subs.find(s => s.n === n) || {n, h:0, c:'#9a8a8b'};
+const area = n => S.settings.areas.find(a => a.n === n) || {n, c:'#9a8a8b'};
+const metaDiaMin = d => (+S.settings.metaDia[d.getDay()] || 0) * 60;
+const logsIn = (a, b) => S.logs.filter(l => l.date >= a && l.date <= b);
+const minOn = d => S.logs.filter(l => l.date === d).reduce((t, l) => t + (+l.min || 0), 0);
+const qOn = d => S.logs.filter(l => l.date === d).reduce((t, l) => t + (+l.q || 0), 0);
+const subOpts = sel => S.settings.subs.map(s => `<option${s.n === sel ? ' selected' : ''}>${esc(s.n)}</option>`).join('');
+const areaOpts = sel => S.settings.areas.map(a => `<option${a.n === sel ? ' selected' : ''}>${esc(a.n)}</option>`).join('');
+const deps = () => S.settings.nav.flatMap(g => g.items).filter(i => i.key.startsWith('dep-'));
+const depOpts = sel => `<option value="">Nenhum</option>` + deps().map(d => `<option value="${esc(d.key)}"${d.key === sel ? ' selected' : ''}>${esc(d.name)}</option>`).join('');
+const navItem = k => S.settings.nav.flatMap(g => g.items).find(i => i.key === k);
+const goalPct = g => g.kind === 'check' ? (g.steps?.length ? g.steps.filter(s => s.done).length / g.steps.length : (g.done ? 1 : 0)) : (+g.target ? clamp((+g.cur || 0) / +g.target, 0, 1) : (g.done ? 1 : 0));
+const weekStart = d => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); return addDays(x, -((x.getDay() + 6) % 7)); };
+function ring(pct, label, sub2, color = 'var(--wine)', size = 150){
+ const r = 52, c = 2 * Math.PI * r, f = clamp(pct, 0, 1);
+ return `<div class="ring" style="width:min(${size}px,100%)"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="${r}" fill="none" stroke="var(--soft)" stroke-width="7"/>${f > 0 ? `<circle cx="60" cy="60" r="${r}" fill="none" stroke="${color}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" style="transition:stroke-dasharray .8s ease"/>` : ''}</svg><div class="rv"><b>${esc(label)}</b><span>${esc(sub2)}</span></div></div>`;
+}
+const bar = (pct, cls = '') => `<div class="bar ${cls}"><i style="width:${(clamp(pct, 0, 1) * 100).toFixed(1)}%"></i></div>`;
+function imgSrc(v){ return typeof v === 'string' && (v.startsWith('/_blob/') || v.startsWith('data:image/')) ? v : ''; }
+function shrink(file){ return new Promise((res, rej) => { const img = new Image(), url = URL.createObjectURL(file); img.onload = () => { const k = Math.min(1, 1400 / Math.max(img.width, img.height)), c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); c.toBlob(b => b ? res(b) : rej(), 'image/jpeg', .85); }; img.onerror = rej; img.src = url; }); }
+async function uploadImg(file){
+ if (!file) return '';
+ const blob = await shrink(file);
+ if (assets){ const r = await assets.upload(blob); return '/_blob/' + r.id; }
+ if (local) return await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
+ toast('Sem permissão para enviar fotos: salvei sem a imagem.'); return '';
+}
+
+/* =============== dialog =============== */
+function openDlg(html, onSubmit){
+ const d = $('#dlg'); d.innerHTML = `<form method="dialog">${html}</form>`;
+ const f = d.querySelector('form');
+ f.onsubmit = async e => { e.preventDefault(); const ok = await onSubmit?.(f); if (ok !== false) d.close(); };
+ f.querySelectorAll('[data-close]').forEach(b => b.onclick = () => d.close());
+ d.showModal(); setTimeout(() => f.querySelector('input:not([type=checkbox]),textarea,select')?.focus(), 30);
+ return f;
+}
+
+/* =============== quotes =============== */
+const QUOTES = [
+ ['Nada na vida deve ser temido, somente compreendido.', 'Marie Curie'],
+ ['Se vi mais longe, foi por estar sobre os ombros de gigantes.', 'Isaac Newton'],
+ ['A sorte favorece apenas a mente preparada.', 'Louis Pasteur'],
+ ['A imaginação é mais importante que o conhecimento.', 'Albert Einstein'],
+ ['Ninguém ignora tudo. Ninguém sabe tudo. Todos nós sabemos alguma coisa. Todos nós ignoramos alguma coisa.', 'Paulo Freire'],
+ ['A vida não examinada não vale a pena ser vivida.', 'Sócrates, na Apologia de Platão'],
+ ['Somos o que repetidamente fazemos. A excelência, portanto, não é um ato, mas um hábito.', 'Will Durant, sobre Aristóteles'],
+ ['A medicina é uma ciência da incerteza e uma arte da probabilidade.', 'William Osler'],
+ ['O que fazemos para aprender, aprendemos fazendo.', 'Aristóteles, Ética a Nicômaco'],
+ ['A educação é a arma mais poderosa que você pode usar para mudar o mundo.', 'Nelson Mandela'],
+ ['Comece onde você está. Use o que você tem. Faça o que você pode.', 'Arthur Ashe'],
+ ['Na vida, não existe nada a temer, mas a entender.', 'Marie Curie'],
+ ['Eu não falhei. Apenas encontrei dez mil maneiras que não funcionam.', 'Atribuída a Thomas Edison'],
+ ['Saber muito não ensina a ter inteligência.', 'Heráclito'],
+ ['A paciência é amarga, mas seu fruto é doce.', 'Atribuída a Jean-Jacques Rousseau'],
+ ['A persistência realiza o impossível.', 'Provérbio chinês']
+];
+const allQuotes = () => [...QUOTES, ...(S.settings.quotes || []).map(q => [q.t, q.a || 'Minha frase'])];
+const quoteOfDay = () => { const q = allQuotes(), d = new Date(); return q[(d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate()) % q.length]; };
+
+/* =============== TIMER =============== */
+const TKEY = 'minha-central-timer';
+let T = {run:false, start:0, acc:0, sub:'Física'};
+try { Object.assign(T, JSON.parse(localStorage.getItem(TKEY) || '{}')); } catch(e){}
+const saveT = () => { try { localStorage.setItem(TKEY, JSON.stringify(T)); } catch(e){} };
+const elapsedMs = () => T.acc + (T.run ? Date.now() - T.start : 0);
+const clockTxt = () => { const s = Math.floor(elapsedMs() / 1000); return pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s / 60) % 60) + ':' + pad(s % 60); };
+function timerHTML(){
+ return `<div class="card wine"><div class="ch"><h3>Cronômetro de estudo</h3><span class="mute" style="color:#f2dcd9">${T.run ? 'contando' : T.acc ? 'pausado' : 'pronto'}</span></div>
+ <div data-clock style="font:600 clamp(48px,8vw,68px)/1 'Cormorant Garamond',serif;margin:4px 0 14px">${clockTxt()}</div>
+ <select data-tsub style="background:#ffffff14;color:var(--onw);border-color:#ffffff40">${subOpts(T.sub)}</select>
+ <div class="row" style="margin-top:12px"><button class="btn" data-tstart style="background:var(--onw);color:var(--wine)">${ic('play')}${T.run ? 'Contando' : T.acc ? 'Continuar' : 'Começar'}</button><button class="btn" data-tpause style="background:#ffffff1f;color:var(--onw)">${ic('pause')}Pausar</button><button class="btn" data-tstop style="background:#ffffff1f;color:var(--onw)">${ic('stop')}Terminar e salvar</button></div>
+ <p class="mute" style="margin:10px 0 0;font-size:13px">Continua contando se você fechar a página. Ao terminar, entra no registro de hoje.</p></div>`;
+}
+document.addEventListener('click', e => {
+ const t = e.target.closest('[data-tstart],[data-tpause],[data-tstop]'); if (!t) return;
+ const sel = document.querySelector('[data-tsub]'); if (sel) T.sub = sel.value;
+ if (t.hasAttribute('data-tstart') && !T.run){ T.run = true; T.start = Date.now(); }
+ if (t.hasAttribute('data-tpause') && T.run){ T.acc += Date.now() - T.start; T.run = false; }
+ if (t.hasAttribute('data-tstop')){ const min = Math.round(elapsedMs() / 60000); if (min < 1) toast('Menos de 1 minuto: nada foi salvo.'); else { put('logs', {date: today(), sub: T.sub, min, q:0, a:0, note:'Cronômetro', at: Date.now()}); toast(fmtH(min) + ' de ' + T.sub + ' salvos'); } T.run = false; T.acc = 0; T.start = 0; }
+ saveT(); refresh();
+});
+document.addEventListener('change', e => { if (e.target.matches('[data-tsub]')){ T.sub = e.target.value; saveT(); } });
+setInterval(() => { $$('[data-clock]').forEach(c => c.textContent = clockTxt()); }, 1000);
+
+/* =============== PAGES =============== */
+const P = {};
+
+/* ---- Dashboard ---- */
+P.dashboard = {
+ title:'Dashboard',
+ shell:() => `<div class="page"><div class="ph"><div><p class="lbl" data-d style="margin:0"></p><h1>Central da minha vida</h1></div><div style="text-align:right"><span class="lbl">dias até a prova</span><div data-dp style="font:600 54px/1 'Cormorant Garamond',serif;color:var(--wine)"></div></div></div>
+ <div class="grid"><div class="stripe" data-quote></div>
+ <div class="g2"><div class="card"><div class="ch"><h3>Hoje</h3><a href="#estudos" class="btn s g">Registrar estudo</a></div><div class="g3" data-rings style="grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center"></div><p class="mute" data-metatxt style="text-align:center;margin:10px 0 0"></p></div><div data-timer></div></div>
+ <div class="g3"><div class="card"><div class="ch"><h3>Tarefas de hoje</h3><a href="#tarefas" class="btn s g">Todas</a></div><div class="grid" style="gap:8px" data-tasks></div><div class="row" style="margin-top:10px;flex-wrap:nowrap"><input data-qt placeholder="Nova tarefa para hoje" aria-label="Nova tarefa para hoje"><button class="btn p" data-qtadd aria-label="Adicionar tarefa">${ic('plus')}</button></div></div>
+ <div class="card"><div class="ch"><h3>Prioridades do mês</h3><a href="#anual" class="btn s g">Planejar</a></div><div data-prio></div></div>
+ <div class="card"><div class="ch"><h3>Agenda</h3><a href="#calendario" class="btn s g">Calendário</a></div><div class="grid" style="gap:8px" data-agenda></div></div></div>
+ <div class="g2"><div class="card"><div class="ch"><h3>Metas em andamento</h3><a href="#metas" class="btn s g">Ver metas</a></div><div class="grid" style="gap:14px" data-goals></div></div>
+ <div class="card"><div class="ch"><h3>Progresso de leitura</h3><a href="#leitura" class="btn s g">Livros</a></div><div class="grid" style="gap:14px" data-books></div></div></div>
+ <div class="g2"><div class="card"><div class="ch"><h3>Foco da semana</h3><a href="#evolucao" class="btn s g">Evolução</a></div><p class="mute" style="margin:-6px 0 10px">Matérias prioritárias e o quanto da meta semanal você já cumpriu</p><div class="grid" style="gap:12px" data-focus></div></div>
+ <div class="card olive"><h3>Técnica Feynman</h3><p style="margin:10px 0 16px">Terminou um assunto? Explique em voz alta, com palavras simples, como se fosse para uma criança. Onde travar é a lacuna: volte ao material só nesse ponto.</p><a href="#feynman" class="btn" style="background:#fbf8f0;color:var(--olive)">Praticar agora</a></div></div></div></div>`,
+ mount(el){
+  const add = () => { const i = el.querySelector('[data-qt]'), t = i.value.trim(); if (!t) return; put('tasks', {title:t, due:today(), pri:'media', area:'Pessoal', dep:'', done:false, at:Date.now()}); i.value = ''; };
+  el.querySelector('[data-qtadd]').onclick = add; el.querySelector('[data-qt]').onkeydown = e => { if (e.key === 'Enter'){ e.preventDefault(); add(); } };
+  el.addEventListener('change', e => { const id = e.target.dataset.tk; if (id){ const t = getDoc('tasks', id); put('tasks', {...t, done:e.target.checked, doneAt: e.target.checked ? Date.now() : null}); } });
+ },
+ update(el){
+  const t = new Date(), td = today();
+  el.querySelector('[data-d]').textContent = t.toLocaleDateString('pt-BR', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+  const dias = Math.ceil((parse(S.settings.prova) - parse(td)) / 864e5); el.querySelector('[data-dp]').textContent = dias >= 0 ? dias : '–';
+  const [qt, qa] = quoteOfDay();
+  el.querySelector('[data-quote]').innerHTML = `<div class="in"><p class="lbl" style="margin:0 0 10px">Frase do dia</p><p class="serif" style="font-size:clamp(24px,3.2vw,34px);font-style:italic;margin:0;color:var(--wine);line-height:1.2">“${esc(qt)}”</p><p class="mute" style="margin:12px 0 0">${esc(qa)}</p></div>`;
+  const m = minOn(td) + (T.run || T.acc ? elapsedMs() / 60000 : 0), meta = metaDiaMin(t), q = qOn(td), mq = +S.settings.metaQ || 0;
+  el.querySelector('[data-rings]').innerHTML = ring(meta ? m / meta : 0, fmtH(m), 'de ' + fmtH(meta), m >= meta && meta ? 'var(--olive)' : 'var(--wine)') + ring(mq ? q / mq : 0, String(q), 'de ' + mq + ' questões', q >= mq && mq ? 'var(--olive)' : 'var(--wine2)');
+  el.querySelector('[data-metatxt]').textContent = meta ? `Meta de hoje: ${fmtH(meta)} de estudo e ${mq} questões.` : 'Hoje não tem meta de horas.';
+  el.querySelector('[data-timer]').innerHTML = timerHTML();
+  const tasks = S.tasks.filter(x => !x.done && x.due && x.due <= td).sort((a, b) => a.due.localeCompare(b.due)).concat(S.tasks.filter(x => x.done && x.due === td));
+  el.querySelector('[data-tasks]').innerHTML = tasks.length ? tasks.slice(0, 7).map(x => `<label class="li${x.done ? ' done' : ''}" style="padding:10px"><input type="checkbox" class="chk" data-tk="${esc(x.id)}"${x.done ? ' checked' : ''}><span class="t"><span class="tt">${esc(x.title)}</span>${x.due < td ? ` <span class="pill" style="background:var(--pink);color:var(--bad)">atrasada</span>` : ''}</span></label>`).join('') : '<div class="empty">Nenhuma tarefa para hoje.</div>';
+  const mo = getDoc('months', td.slice(0, 7));
+  el.querySelector('[data-prio]').innerHTML = mo?.focus?.length ? `<p class="lbl" style="margin:0 0 8px">${MESES[t.getMonth()]}</p><ol style="margin:0;padding-left:20px;display:grid;gap:6px">${mo.focus.map(f => `<li>${esc(f)}</li>`).join('')}</ol>` : '<div class="empty">Defina as prioridades deste mês no Planejamento anual.</div>';
+  const ev = S.events.filter(e => e.date >= td).sort((a, b) => (a.date + (a.time || '99')).localeCompare(b.date + (b.time || '99'))).slice(0, 5);
+  el.querySelector('[data-agenda]').innerHTML = ev.length ? ev.map(e => `<div class="li" style="padding:10px"><span class="dot" style="background:${esc(area(e.area).c)}"></span><span class="t">${esc(e.title)}<br><span class="mute">${e.date === td ? 'Hoje' : esc(fmtD(e.date))}${e.time ? ' · ' + esc(e.time) : ''}</span></span></div>`).join('') : '<div class="empty">Nada agendado.</div>';
+  const gs = S.goals.filter(g => !g.done && goalPct(g) < 1).sort((a, b) => goalPct(b) - goalPct(a)).slice(0, 4);
+  el.querySelector('[data-goals]').innerHTML = gs.length ? gs.map(g => `<div><div class="row" style="justify-content:space-between;align-items:center;margin-bottom:6px"><span>${esc(g.title)}</span><b class="serif" style="font-size:20px">${Math.round(goalPct(g) * 100)}%</b></div>${bar(goalPct(g))}</div>`).join('') : '<div class="empty">Nenhuma meta em andamento.</div>';
+  const bs = S.books.filter(b => b.status === 'lendo').slice(0, 4);
+  el.querySelector('[data-books]').innerHTML = bs.length ? bs.map(b => { const p = +b.pages ? (+b.cur || 0) / +b.pages : 0; return `<div><div class="row" style="justify-content:space-between;align-items:center;margin-bottom:6px"><span><b>${esc(b.title)}</b> <span class="mute">${b.kind === 'vestibular' ? 'vestibular' : 'pessoal'}</span></span><span class="mute">${+b.cur || 0}/${+b.pages || 0} pág.</span></div>${bar(p, 'ol')}</div>`; }).join('') : '<div class="empty">Nenhum livro em leitura agora.</div>';
+  el.querySelector('[data-focus]').innerHTML = weekFocus().slice(0, 5).map(r => `<div><div class="row" style="justify-content:space-between;margin-bottom:6px"><span>${esc(r.s.n)}${r.s.p ? ' <span class="pill" style="background:var(--wine);color:var(--onw)">foco</span>' : ''}</span><span class="mute">${fmtH(r.done)} de ${fmtH(r.goal)}</span></div>${bar(r.f, r.f >= 1 ? 'ol' : '')}</div>`).join('');
+ }
+};
+function weekFocus(){
+ const t = new Date(), ws = weekStart(t), done = {};
+ logsIn(ymd(ws), today()).forEach(l => done[l.sub] = (done[l.sub] || 0) + (+l.min || 0));
+ return S.settings.subs.filter(s => +s.h > 0).map(s => ({s, done: done[s.n] || 0, goal: s.h * 60, f: (done[s.n] || 0) / (s.h * 60)})).sort((a, b) => (b.s.p - a.s.p) || (a.f - b.f));
+}
+
+/* ---- Calendário ---- */
+P.calendario = {
+ title:'Calendário',
+ shell:() => `<div class="page"><style>.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.cal .wd{font-size:12px;color:var(--mute);text-align:center;font-weight:600;padding-bottom:4px}.day{min-height:96px;background:var(--bg);border:1px solid transparent;border-radius:14px;padding:7px;text-align:left;display:flex;flex-direction:column;gap:3px;cursor:pointer;font:inherit;color:inherit;transition:background .2s,border-color .2s}.day:hover{border-color:var(--line)}.day.out{opacity:.35}.day.today .n{background:var(--wine);color:var(--onw);border-radius:999px;width:26px;height:26px;display:grid;place-items:center}.day.sel{background:var(--pink)}.day .n{font-weight:600;font-size:14px}.day .ev{font-size:11.5px;border-radius:6px;padding:1px 6px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.day .st{font-size:11px;color:var(--mute)}@media(max-width:640px){.day{min-height:54px;padding:4px}.day .ev{font-size:0;height:5px;padding:0}.day .st{display:none}}.calw{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px}@media(max-width:1100px){.calw{grid-template-columns:minmax(0,1fr)}}</style>
+ <div class="ph"><div><h1 data-ct></h1><p>Clique em um dia para ver e adicionar compromissos.</p></div><div class="row" style="align-items:center"><button class="ib" data-cp aria-label="Mês anterior">${ic('chevl')}</button><select data-cm style="width:auto" aria-label="Mês">${MESES.map((m, i) => `<option value="${i}">${m}</option>`).join('')}</select><select data-cy style="width:auto" aria-label="Ano"></select><button class="ib" data-cn aria-label="Próximo mês">${ic('chev')}</button><button class="btn g s" data-ctd>Hoje</button></div></div>
+ <div class="calw"><div class="card"><div class="cal" data-cal></div></div><div class="card"><h3 data-dt></h3><p class="mute" data-ds></p><div class="grid" style="gap:8px;margin:12px 0" data-di></div><button class="btn p" data-addev>${ic('plus')}Adicionar neste dia</button></div></div></div>`,
+ mount(el){
+  el.querySelector('[data-cal]').onclick = e => { const b = e.target.closest('[data-day]'); if (!b) return; ui.selDay = b.dataset.day; const d = parse(ui.selDay); ui.calM = d.getMonth(); ui.calY = d.getFullYear(); this.update(el); };
+  el.querySelector('[data-cp]').onclick = () => { ui.calM--; if (ui.calM < 0){ ui.calM = 11; ui.calY--; } this.update(el); };
+  el.querySelector('[data-cn]').onclick = () => { ui.calM++; if (ui.calM > 11){ ui.calM = 0; ui.calY++; } this.update(el); };
+  el.querySelector('[data-cm]').onchange = e => { ui.calM = +e.target.value; this.update(el); };
+  el.querySelector('[data-cy]').onchange = e => { ui.calY = +e.target.value; this.update(el); };
+  el.querySelector('[data-ctd]').onclick = () => { const t = new Date(); ui.calY = t.getFullYear(); ui.calM = t.getMonth(); ui.selDay = today(); this.update(el); };
+  el.querySelector('[data-addev]').onclick = () => eventDlg({date: ui.selDay});
+  el.querySelector('[data-di]').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const ev = getDoc('events', b.dataset.id); if (b.dataset.a === 'ed') eventDlg(ev); if (b.dataset.a === 'rm') confirmDel(ev.title, () => del('events', ev.id)); });
+  el.querySelector('[data-di]').addEventListener('change', e => { const id = e.target.dataset.ck; if (id){ const ev = getDoc('events', id); put('events', {...ev, done:e.target.checked}); } });
+ },
+ update(el){
+  const yN = new Date().getFullYear(), ys = new Set([yN - 1, yN, yN + 1, yN + 2, +S.settings.year, ui.calY]);
+  el.querySelector('[data-cy]').innerHTML = [...ys].sort().map(y => `<option${y === ui.calY ? ' selected' : ''}>${y}</option>`).join('');
+  el.querySelector('[data-cm]').value = ui.calM;
+  el.querySelector('[data-ct]').textContent = MESES[ui.calM] + ' ' + ui.calY;
+  const first = new Date(ui.calY, ui.calM, 1), st = addDays(first, -first.getDay()), td = today();
+  let h = DS.map(d => `<div class="wd">${d}</div>`).join('');
+  for (let i = 0; i < 42; i++){
+   const d = addDays(st, i), k = ymd(d); if (i >= 35 && d.getMonth() !== ui.calM) break;
+   const ev = S.events.filter(e => e.date === k), m = minOn(k), tk = S.tasks.filter(x => x.due === k && !x.done).length;
+   h += `<button class="day${d.getMonth() !== ui.calM ? ' out' : ''}${k === td ? ' today' : ''}${k === ui.selDay ? ' sel' : ''}" data-day="${k}"><span class="n">${d.getDate()}</span>${ev.slice(0, 3).map(e => `<span class="ev" style="background:${esc(area(e.area).c)}">${esc(e.title)}</span>`).join('')}${ev.length > 3 ? `<span class="st">+${ev.length - 3}</span>` : ''}${tk ? `<span class="st">${tk} tarefa${tk > 1 ? 's' : ''}</span>` : ''}${m ? `<span class="st">Estudo ${fmtH(m)}</span>` : ''}</button>`;
+  }
+  el.querySelector('[data-cal]').innerHTML = h;
+  el.querySelector('[data-dt]').textContent = parse(ui.selDay).toLocaleDateString('pt-BR', {weekday:'long', day:'numeric', month:'long'});
+  const ms = minOn(ui.selDay), qs = qOn(ui.selDay);
+  el.querySelector('[data-ds]').textContent = ms || qs ? `Estudo: ${fmtH(ms)} e ${qs} questões.` : 'Nenhum estudo registrado neste dia.';
+  const ev = S.events.filter(e => e.date === ui.selDay).sort((a, b) => (a.time || '99').localeCompare(b.time || '99'));
+  const tk = S.tasks.filter(x => x.due === ui.selDay);
+  el.querySelector('[data-di]').innerHTML = (ev.length ? ev.map(e => `<div class="li${e.done ? ' done' : ''}" data-id="${esc(e.id)}"><input type="checkbox" class="chk" data-ck="${esc(e.id)}"${e.done ? ' checked' : ''} aria-label="Feito"><span class="dot" style="background:${esc(area(e.area).c)}"></span><span class="t"><span class="tt">${e.time ? '<b>' + esc(e.time) + '</b> ' : ''}${esc(e.title)}</span><br><span class="mute">${esc(e.area)}</span></span><span class="acts"><button class="ib" data-a="ed" data-id="${esc(e.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(e.id)}" aria-label="Apagar">${ic('trash')}</button></span></div>`).join('') : '<div class="empty">Nada marcado neste dia.</div>')
+   + (tk.length ? `<p class="lbl" style="margin:8px 0 0">Tarefas com prazo neste dia</p>` + tk.map(x => `<div class="li${x.done ? ' done' : ''}"><span class="t"><span class="tt">${esc(x.title)}</span></span></div>`).join('') : '');
+ }
+};
+function eventDlg(ev = {}){
+ openDlg(`<h3>${ev.id ? 'Editar compromisso' : 'Novo compromisso'}</h3><label class="f">O que vai fazer<input name="ttl" required value="${esc(ev.title || '')}"></label><div class="two"><label class="f">Data<input type="date" name="date" required value="${esc(ev.date || today())}"></label><label class="f">Horário<input type="time" name="time" value="${esc(ev.time || '')}"></label></div><label class="f">Área<select name="area">${areaOpts(ev.area)}</select></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { put('events', {...ev, title:f.ttl.value.trim(), date:f.date.value, time:f.time.value, area:f.area.value, done:!!ev.done}); ui.selDay = f.date.value; });
+}
+
+/* ---- Tarefas ---- */
+const PRI = {alta:['Alta','var(--bad)'], media:['Média','var(--mid)'], baixa:['Baixa','var(--olive)']};
+function taskDlg(t = {}){
+ openDlg(`<h3>${t.id ? 'Editar tarefa' : 'Nova tarefa'}</h3><label class="f">Tarefa<input name="ttl" required value="${esc(t.title || '')}"></label><div class="two"><label class="f">Prazo<input type="date" name="due" value="${esc(t.due ?? today())}"></label><label class="f">Prioridade<select name="pri">${Object.entries(PRI).map(([k, v]) => `<option value="${k}"${(t.pri || 'media') === k ? ' selected' : ''}>${v[0]}</option>`).join('')}</select></label></div><div class="two"><label class="f">Área<select name="area">${areaOpts(t.area)}</select></label><label class="f">Departamento<select name="dep">${depOpts(t.dep)}</select></label></div><label class="f">Observação<textarea name="note" rows="2">${esc(t.note || '')}</textarea></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => put('tasks', {...t, title:f.ttl.value.trim(), due:f.due.value, pri:f.pri.value, area:f.area.value, dep:f.dep.value, note:f.note.value.trim(), done:!!t.done, at:t.at || Date.now()}));
+}
+function taskRow(x){
+ const td = today(), late = !x.done && x.due && x.due < td;
+ return `<div class="li${x.done ? ' done' : ''}" data-id="${esc(x.id)}"><input type="checkbox" class="chk" data-tk="${esc(x.id)}"${x.done ? ' checked' : ''} aria-label="Concluída"><span class="t"><span class="tt">${esc(x.title)}</span><br><span class="mute"><span class="dot" style="background:${PRI[x.pri || 'media'][1]};width:8px;height:8px"></span> ${PRI[x.pri || 'media'][0]}${x.due ? ' · ' + (x.due === td ? 'hoje' : esc(fmtD(x.due))) : ''}${late ? ' · <b style="color:var(--bad)">atrasada</b>' : ''} · ${esc(x.area || '')}${x.dep && navItem(x.dep) ? ' · ' + esc(navItem(x.dep).name) : ''}</span></span><span class="acts"><button class="ib" data-a="ed" data-id="${esc(x.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(x.id)}" aria-label="Apagar">${ic('trash')}</button></span></div>`;
+}
+function bindTaskList(box){
+ box.addEventListener('change', e => { const id = e.target.dataset.tk; if (id){ const t = getDoc('tasks', id); put('tasks', {...t, done:e.target.checked, doneAt:e.target.checked ? Date.now() : null}); } });
+ box.addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (!b) return; const t = getDoc('tasks', b.dataset.id); if (b.dataset.a === 'ed') taskDlg(t); if (b.dataset.a === 'rm') confirmDel(t.title, () => del('tasks', t.id)); });
+}
+P.tarefas = {
+ title:'Tarefas',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Tarefas</h1><p data-sum></p></div><button class="btn p" data-new>${ic('plus')}Nova tarefa</button></div>
+ <div class="row" style="margin-bottom:16px;justify-content:space-between;align-items:center"><div class="tabs" data-tf>${[['abertas','Abertas'],['hoje','Hoje'],['semana','Esta semana'],['atrasadas','Atrasadas'],['concluidas','Concluídas']].map(([k, v]) => `<button data-f="${k}">${v}</button>`).join('')}</div><div class="row"><select data-ta style="width:auto" aria-label="Filtrar por área"><option value="">Todas as áreas</option></select><select data-td style="width:auto" aria-label="Filtrar por departamento"><option value="">Todos os departamentos</option></select></div></div>
+ <div class="card"><div class="grid" style="gap:8px" data-list></div></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => taskDlg();
+  el.querySelector('[data-tf]').onclick = e => { const b = e.target.closest('[data-f]'); if (b){ ui.taskF = b.dataset.f; this.update(el); } };
+  el.querySelector('[data-ta]').onchange = () => this.update(el);
+  el.querySelector('[data-td]').onchange = () => this.update(el);
+  bindTaskList(el.querySelector('[data-list]'));
+ },
+ update(el){
+  const td = today(), we = ymd(addDays(weekStart(new Date()), 6));
+  el.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b.dataset.f === ui.taskF));
+  const sa = el.querySelector('[data-ta]'), av = sa.value; sa.innerHTML = '<option value="">Todas as áreas</option>' + areaOpts(av); sa.value = av;
+  const sd = el.querySelector('[data-td]'), dv = sd.value; sd.innerHTML = '<option value="">Todos os departamentos</option>' + deps().map(d => `<option value="${esc(d.key)}">${esc(d.name)}</option>`).join(''); sd.value = deps().some(d => d.key === dv) ? dv : '';
+  let ls = S.tasks.filter(x => (!av || x.area === av) && (!sd.value || x.dep === sd.value));
+  const f = ui.taskF;
+  ls = ls.filter(x => f === 'concluidas' ? x.done : !x.done && (f === 'abertas' || (f === 'hoje' && x.due && x.due <= td) || (f === 'semana' && x.due && x.due <= we) || (f === 'atrasadas' && x.due && x.due < td)));
+  const po = {alta:0, media:1, baixa:2};
+  ls.sort((a, b) => f === 'concluidas' ? (b.doneAt || 0) - (a.doneAt || 0) : ((a.due || '9999').localeCompare(b.due || '9999') || po[a.pri || 'media'] - po[b.pri || 'media']));
+  const open = S.tasks.filter(x => !x.done).length, late = S.tasks.filter(x => !x.done && x.due && x.due < td).length;
+  el.querySelector('[data-sum]').textContent = `${open} abertas${late ? ' · ' + late + ' atrasadas' : ''} · ${S.tasks.filter(x => x.done).length} concluídas`;
+  el.querySelector('[data-list]').innerHTML = ls.length ? ls.map(taskRow).join('') : '<div class="empty">Nada aqui.</div>';
+ }
+};
+
+/* ---- Metas ---- */
+function goalDlg(g = {}){
+ const steps = (g.steps || []).map(s => (s.done ? '[x] ' : '') + s.t).join('\n');
+ const f = openDlg(`<h3>${g.id ? 'Editar meta' : 'Nova meta'}</h3><label class="f">Meta<input name="ttl" required value="${esc(g.title || '')}" placeholder="Ex.: Fazer 3 de 7 em Física"></label><div class="two"><label class="f">Área<select name="area">${areaOpts(g.area)}</select></label><label class="f">Prazo<input type="date" name="due" value="${esc(g.due || '')}"></label></div><label class="f">Departamento<select name="dep">${depOpts(g.dep)}</select></label><label class="f">Como medir<select name="kind"><option value="num"${g.kind !== 'check' ? ' selected' : ''}>Número (ex.: 47 acertos)</option><option value="check"${g.kind === 'check' ? ' selected' : ''}>Etapas (lista)</option></select></label><div class="two" data-k="num"><label class="f">Atual<input type="number" step="any" name="cur" value="${esc(g.cur ?? 0)}"></label><label class="f">Alvo<input type="number" step="any" name="tgt" value="${esc(g.target ?? 100)}"></label></div><label class="f" data-k="num">Unidade<input name="unit" value="${esc(g.unit || '')}" placeholder="acertos, páginas, kg…"></label><label class="f" data-k="check">Etapas (uma por linha; comece com [x] as já feitas)<textarea name="steps" rows="5">${esc(steps)}</textarea></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { const kind = f.kind.value; put('goals', {...g, title:f.ttl.value.trim(), area:f.area.value, due:f.due.value, dep:f.dep.value, kind, cur:+f.cur.value || 0, target:+f.tgt.value || 0, unit:f.unit.value.trim(), steps: f.steps.value.split('\n').map(l => l.trim()).filter(Boolean).map(l => ({t:l.replace(/^\[x\]\s*/i, ''), done:/^\[x\]/i.test(l)})), done:!!g.done, at:g.at || Date.now()}); });
+ const sw = () => f.querySelectorAll('[data-k]').forEach(x => x.hidden = x.dataset.k !== f.kind.value); f.kind.onchange = sw; sw();
+}
+function goalCard(g){
+ const p = goalPct(g), done = g.done || p >= 1;
+ return `<div class="card" data-id="${esc(g.id)}" style="display:grid;gap:12px"><div class="row" style="justify-content:space-between;align-items:start;flex-wrap:nowrap"><div><span class="pill"><span class="dot" style="background:${esc(area(g.area).c)}"></span>${esc(g.area)}</span><h3 style="margin-top:8px">${esc(g.title)}</h3>${g.due ? `<p class="mute" style="margin:4px 0 0">Prazo: ${esc(fmtD(g.due))}</p>` : ''}</div><div style="width:84px;flex:none">${ring(p, Math.round(p * 100) + '%', done ? 'concluída' : '', done ? 'var(--olive)' : 'var(--wine)', 84)}</div></div>
+ ${g.kind === 'check' ? `<div class="grid" style="gap:6px">${(g.steps || []).map((s, i) => `<label class="row" style="align-items:center;gap:8px;flex-wrap:nowrap"><input type="checkbox" class="chk" data-gs="${esc(g.id)}" data-i="${i}"${s.done ? ' checked' : ''}><span style="${s.done ? 'text-decoration:line-through;color:var(--mute)' : ''}">${esc(s.t)}</span></label>`).join('')}</div>` : `<div>${bar(p)}<div class="row" style="justify-content:space-between;align-items:center;margin-top:10px"><span class="mute">${+g.cur || 0} de ${+g.target || 0} ${esc(g.unit || '')}</span><span class="acts"><button class="btn s g" data-gm="${esc(g.id)}" data-d="-1" aria-label="Diminuir">−</button><button class="btn s" data-gm="${esc(g.id)}" data-d="1" aria-label="Aumentar">+1</button></span></div></div>`}
+ <div class="row" style="justify-content:end"><button class="btn s g" data-a="done" data-id="${esc(g.id)}">${g.done ? 'Reabrir' : 'Marcar concluída'}</button><button class="ib" data-a="ed" data-id="${esc(g.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(g.id)}" aria-label="Apagar">${ic('trash')}</button></div></div>`;
+}
+function bindGoals(box){
+ box.addEventListener('click', e => {
+  const m = e.target.closest('[data-gm]'); if (m){ const g = getDoc('goals', m.dataset.gm); put('goals', {...g, cur: Math.max(0, (+g.cur || 0) + +m.dataset.d)}); return; }
+  const b = e.target.closest('button[data-a]'); if (!b) return; const g = getDoc('goals', b.dataset.id);
+  if (b.dataset.a === 'ed') goalDlg(g); if (b.dataset.a === 'rm') confirmDel(g.title, () => del('goals', g.id)); if (b.dataset.a === 'done') put('goals', {...g, done:!g.done});
+ });
+ box.addEventListener('change', e => { const id = e.target.dataset.gs; if (id){ const g = getDoc('goals', id), st = structuredClone(g.steps || []); st[+e.target.dataset.i].done = e.target.checked; put('goals', {...g, steps:st}); } });
+}
+P.metas = {
+ title:'Metas',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Metas</h1><p data-sum></p></div><button class="btn p" data-new>${ic('plus')}Nova meta</button></div><div class="g2" data-list></div><h3 style="margin:30px 0 12px">Concluídas</h3><div class="g2" data-done></div></div>`,
+ mount(el){ el.querySelector('[data-new]').onclick = () => goalDlg(); bindGoals(el); },
+ update(el){
+  const on = S.goals.filter(g => !g.done && goalPct(g) < 1), dn = S.goals.filter(g => g.done || goalPct(g) >= 1);
+  el.querySelector('[data-sum]').textContent = `${on.length} em andamento · ${dn.length} concluídas`;
+  el.querySelector('[data-list]').innerHTML = on.length ? on.map(goalCard).join('') : '<div class="empty">Crie sua primeira meta. Exemplo: 47 acertos no simulado, com alvo 47.</div>';
+  el.querySelector('[data-done]').innerHTML = dn.length ? dn.map(goalCard).join('') : '<div class="empty">Nenhuma meta concluída ainda.</div>';
+ }
+};
+
+/* ---- Roda da vida ---- */
+P.roda = {
+ title:'Roda da vida',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Roda da vida</h1><p>Dê uma nota de 0 a 10 para cada área neste mês. Repita todo mês para ver a evolução.</p></div><div class="row" style="align-items:center"><button class="ib" data-p aria-label="Mês anterior">${ic('chevl')}</button><b data-l class="serif" style="font-size:24px;min-width:170px;text-align:center"></b><button class="ib" data-n aria-label="Próximo mês">${ic('chev')}</button></div></div>
+ <div class="g2"><div class="card" style="display:grid;place-items:center"><svg viewBox="0 0 360 360" data-w style="width:min(440px,100%)"></svg></div><div class="card"><h3>Notas do mês</h3><div class="grid" style="gap:12px;margin-top:12px" data-s></div><p class="mute" data-cmp style="margin:14px 0 0"></p><button class="btn g s" data-ed style="margin-top:12px">${ic('edit')}Editar áreas da roda</button></div></div></div>`,
+ mount(el){
+  if (!ui.roda) ui.roda = today().slice(0, 7);
+  const mv = n => { const d = parse(ui.roda + '-01'); d.setMonth(d.getMonth() + n); ui.roda = ymd(d).slice(0, 7); this.update(el); };
+  el.querySelector('[data-p]').onclick = () => mv(-1); el.querySelector('[data-n]').onclick = () => mv(1);
+  el.querySelector('[data-s]').addEventListener('change', e => { const a = e.target.dataset.ar; if (a == null) return; const d = getDoc('wheel', ui.roda) || {id: ui.roda, scores:{}}; put('wheel', {...d, scores:{...d.scores, [a]: +e.target.value}}); });
+  el.querySelector('[data-s]').addEventListener('input', e => { const a = e.target.dataset.ar; if (a != null){ const o = e.target.parentElement.querySelector('output'); if (o) o.textContent = e.target.value; } });
+  el.querySelector('[data-ed]').onclick = () => openDlg(`<h3>Áreas da roda</h3><label class="f">Uma área por linha (de 4 a 12)<textarea name="a" rows="9">${esc(S.settings.wheelAreas.join('\n'))}</textarea></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`, f => { const a = f.a.value.split('\n').map(x => x.trim()).filter(Boolean).slice(0, 12); if (a.length < 4){ toast('Coloque pelo menos 4 áreas.'); return false; } S.settings.wheelAreas = a; saveSettings('Áreas salvas'); });
+ },
+ update(el){
+  const [y, m] = ui.roda.split('-').map(Number); el.querySelector('[data-l]').textContent = MESES[m - 1] + ' ' + y;
+  const A = S.settings.wheelAreas, sc = getDoc('wheel', ui.roda)?.scores || {}, prevK = ymd(new Date(y, m - 2, 1)).slice(0, 7), pv = getDoc('wheel', prevK)?.scores;
+  const n = A.length, cx = 180, cy = 180, R = 120, cols = ['#6e1f33','#8f3b4f','#b0656f','#c27b86','#6b6f3a','#8d9150','#9b7a54','#c08a3e','#5f7470','#7a3e6b','#a8354b','#7d8f4e'];
+  let svg = '';
+  for (let k = 1; k <= 5; k++) svg += `<circle cx="${cx}" cy="${cy}" r="${R * k / 5}" fill="none" stroke="var(--line)"/>`;
+  A.forEach((a, i) => {
+   const a0 = -Math.PI / 2 + i * 2 * Math.PI / n, a1 = a0 + 2 * Math.PI / n, r = R * clamp(+sc[a] || 0, 0, 10) / 10;
+   const p = (ang, rr) => (cx + rr * Math.cos(ang)).toFixed(1) + ' ' + (cy + rr * Math.sin(ang)).toFixed(1);
+   if (r > 0) svg += `<path d="M${cx} ${cy}L${p(a0, r)}A${r} ${r} 0 0 1 ${p(a1, r)}Z" fill="${cols[i % cols.length]}" fill-opacity=".85" stroke="var(--card)" stroke-width="2"/>`;
+   svg += `<line x1="${cx}" y1="${cy}" x2="${p(a0, R).split(' ')[0]}" y2="${p(a0, R).split(' ')[1]}" stroke="var(--line)"/>`;
+   const mid = (a0 + a1) / 2, lx = cx + (R + 26) * Math.cos(mid), ly = cy + (R + 26) * Math.sin(mid);
+   svg += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${Math.abs(Math.cos(mid)) < .3 ? 'middle' : Math.cos(mid) > 0 ? 'start' : 'end'}" dominant-baseline="middle" font-size="11.5" fill="var(--ink)" font-family="DM Sans">${esc(a.length > 16 ? a.slice(0, 15) + '…' : a)} ${+sc[a] || 0}</text>`;
+  });
+  el.querySelector('[data-w]').innerHTML = svg;
+  const box = el.querySelector('[data-s]');
+  if (!box.contains(document.activeElement)) box.innerHTML = A.map(a => `<label class="f" style="grid-template-columns:minmax(0,1fr) 44px;align-items:center"><span style="grid-column:1/-1;color:var(--ink)">${esc(a)}</span><input type="range" min="0" max="10" step="1" value="${+sc[a] || 0}" data-ar="${esc(a)}" style="min-height:28px;padding:0;accent-color:var(--wine);border:0;background:transparent"><output class="serif" style="font-size:22px;text-align:right">${+sc[a] || 0}</output></label>`).join('');
+  const avg = A.reduce((t, a) => t + (+sc[a] || 0), 0) / n;
+  el.querySelector('[data-cmp]').textContent = `Média do mês: ${avg.toFixed(1)}` + (pv ? ` · mês anterior: ${(A.reduce((t, a) => t + (+pv[a] || 0), 0) / n).toFixed(1)}` : '');
+ }
+};
+
+/* ---- Planejamento anual ---- */
+P.anual = {
+ title:'Planejamento anual',
+ shell:() => `<div class="page"><div class="ph"><div><h1 data-t></h1><p>Prioridades e anotações de cada mês. As do mês atual aparecem no dashboard. Troque o ano no topo da barra lateral.</p></div></div><div class="g3" data-m></div></div>`,
+ mount(el){
+  el.querySelector('[data-m]').addEventListener('click', e => {
+   const b = e.target.closest('button[data-a]'); if (!b) return; const k = b.dataset.k, d = getDoc('months', k) || {id:k, focus:[], notes:''};
+   if (b.dataset.a === 'add'){ const i = el.querySelector(`[data-in="${k}"]`), v = i.value.trim(); if (v){ put('months', {...d, focus:[...(d.focus || []), v]}); } }
+   if (b.dataset.a === 'rm') confirmDel(d.focus[+b.dataset.i], () => { const f = [...d.focus]; f.splice(+b.dataset.i, 1); put('months', {...d, focus:f}); });
+   if (b.dataset.a === 'note') openDlg(`<h3>${MESES[+k.slice(5) - 1]} ${k.slice(0, 4)}</h3><label class="f">Anotações do mês<textarea name="n" rows="8">${esc(d.notes || '')}</textarea></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`, f => put('months', {...d, notes:f.n.value}));
+  });
+  el.querySelector('[data-m]').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.dataset.in){ e.preventDefault(); el.querySelector(`button[data-a=add][data-k="${e.target.dataset.in}"]`).click(); } });
+ },
+ update(el){
+  const y = +S.settings.year, cur = today().slice(0, 7);
+  el.querySelector('[data-t]').textContent = 'Planejamento ' + y;
+  const box = el.querySelector('[data-m]'); if (box.contains(document.activeElement) && document.activeElement.value) return;
+  box.innerHTML = MESES.map((mn, i) => {
+   const k = y + '-' + pad(i + 1), d = getDoc('months', k), h = logsIn(k + '-01', k + '-31').reduce((t, l) => t + (+l.min || 0), 0), tk = S.tasks.filter(x => x.due && x.due.startsWith(k));
+   return `<div class="card${k === cur ? ' pink' : ''}" style="display:grid;gap:10px;align-content:start"><div class="row" style="justify-content:space-between;align-items:center"><h3>${mn}</h3>${k === cur ? '<span class="pill" style="background:var(--wine);color:var(--onw)">agora</span>' : ''}</div>
+   <p class="mute" style="margin:0">${h ? fmtH(h) + ' de estudo' : 'Sem estudo registrado'}${tk.length ? ' · ' + tk.filter(x => x.done).length + '/' + tk.length + ' tarefas' : ''}</p>
+   <ol style="margin:0;padding-left:20px;display:grid;gap:4px">${(d?.focus || []).map((f, j) => `<li><span style="display:flex;gap:6px;align-items:center;justify-content:space-between"><span>${esc(f)}</span><button class="ib" style="width:28px;height:28px" data-a="rm" data-k="${k}" data-i="${j}" aria-label="Remover">${ic('x')}</button></span></li>`).join('')}</ol>
+   <div class="row" style="flex-wrap:nowrap"><input data-in="${k}" placeholder="Nova prioridade" aria-label="Nova prioridade de ${mn}"><button class="btn s p" data-a="add" data-k="${k}" aria-label="Adicionar">${ic('plus')}</button></div>
+   <button class="btn s g" data-a="note" data-k="${k}">${d?.notes ? 'Ver anotações' : 'Anotações'}</button></div>`;
+  }).join('');
+ }
+};
+
+/* ---- Estudo do dia ---- */
+function logDlg(l = {}){
+ openDlg(`<h3>${l.id ? 'Editar registro' : 'Registrar estudo'}</h3><div class="two"><label class="f">Data<input type="date" name="date" required value="${esc(l.date || ui.logDay)}"></label><label class="f">Matéria<select name="sub">${subOpts(l.sub)}</select></label></div><div class="two"><label class="f">Horas<input type="number" name="h" min="0" max="16" value="${Math.floor((+l.min || 0) / 60)}"></label><label class="f">Minutos<input type="number" name="m" min="0" max="59" step="5" value="${(+l.min || 0) % 60}"></label></div><div class="two"><label class="f">Questões feitas<input type="number" name="q" min="0" value="${+l.q || 0}"></label><label class="f">Acertos<input type="number" name="a" min="0" value="${+l.a || 0}"></label></div><label class="f">Assunto<input name="note" value="${esc(l.note || '')}" placeholder="Ex.: Leis de Newton, lista 2"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { const min = (+f.h.value || 0) * 60 + (+f.m.value || 0), q = +f.q.value || 0, a = Math.min(+f.a.value || 0, q); if (!min && !q){ toast('Coloque o tempo ou as questões.'); return false; } put('logs', {...l, date:f.date.value, sub:f.sub.value, min, q, a, note:f.note.value.trim(), at:l.at || Date.now()}); ui.logDay = f.date.value; });
+}
+P.estudos = {
+ title:'Estudo do dia',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Estudo do dia</h1><p>Cronometre ou lance depois. Dá para voltar em qualquer dia e corrigir.</p></div><button class="btn p" data-new>${ic('plus')}Registrar estudo</button></div>
+ <div class="g2"><div data-timer></div><div class="card"><div class="ch"><h3 data-dt></h3><div class="row" style="align-items:center"><button class="ib" data-p aria-label="Dia anterior">${ic('chevl')}</button><input type="date" data-d style="width:auto" aria-label="Escolher dia"><button class="ib" data-n aria-label="Próximo dia">${ic('chev')}</button></div></div><div class="g3" data-r style="grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;margin-bottom:12px"></div><div class="grid" style="gap:8px" data-l></div></div></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => logDlg();
+  el.querySelector('[data-p]').onclick = () => { ui.logDay = ymd(addDays(parse(ui.logDay), -1)); this.update(el); };
+  el.querySelector('[data-n]').onclick = () => { ui.logDay = ymd(addDays(parse(ui.logDay), 1)); this.update(el); };
+  el.querySelector('[data-d]').onchange = e => { if (e.target.value){ ui.logDay = e.target.value; this.update(el); } };
+  el.querySelector('[data-l]').addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (!b) return; const l = getDoc('logs', b.dataset.id); if (b.dataset.a === 'ed') logDlg(l); if (b.dataset.a === 'rm') confirmDel(`${l.sub}, ${fmtH(l.min)}`, () => del('logs', l.id)); });
+ },
+ update(el){
+  el.querySelector('[data-timer]').innerHTML = timerHTML();
+  const d = ui.logDay; el.querySelector('[data-d]').value = d;
+  el.querySelector('[data-dt]').textContent = d === today() ? 'Hoje' : parse(d).toLocaleDateString('pt-BR', {weekday:'long', day:'numeric', month:'short'});
+  const ls = S.logs.filter(l => l.date === d).sort((a, b) => (a.at || 0) - (b.at || 0));
+  const m = ls.reduce((t, l) => t + (+l.min || 0), 0), q = ls.reduce((t, l) => t + (+l.q || 0), 0), a = ls.reduce((t, l) => t + (+l.a || 0), 0), meta = metaDiaMin(parse(d));
+  el.querySelector('[data-r]').innerHTML = ring(meta ? m / meta : 0, fmtH(m), 'meta ' + fmtH(meta), m >= meta && meta ? 'var(--olive)' : 'var(--wine)', 130) + ring(q ? a / q : 0, q ? Math.round(a / q * 100) + '%' : '–', q + ' questões', 'var(--olive)', 130);
+  el.querySelector('[data-l]').innerHTML = ls.length ? ls.map(l => `<div class="li" data-id="${esc(l.id)}"><span class="dot" style="background:${esc(sub(l.sub).c)}"></span><span class="t"><b>${esc(l.sub)}</b> · ${fmtH(+l.min || 0)}${+l.q ? ` · ${+l.q} questões, ${+l.a || 0} acertos` : ''}${l.note ? `<br><span class="mute">${esc(l.note)}</span>` : ''}</span><span class="acts"><button class="ib" data-a="ed" data-id="${esc(l.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(l.id)}" aria-label="Apagar">${ic('trash')}</button></span></div>`).join('') : '<div class="empty">Nenhum registro neste dia.</div>';
+ }
+};
+
+/* ---- Evolução ---- */
+P.evolucao = {
+ title:'Evolução',
+ shell:() => `<div class="page"><style>.bars{display:flex;align-items:end;gap:4px;height:220px;padding-top:22px;border-bottom:1px solid var(--line)}.bc{flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;height:100%;position:relative}.bc .f{width:100%;max-width:40px;background:linear-gradient(180deg,var(--wine2),var(--wine));border-radius:8px 8px 2px 2px;min-height:2px;transition:height .6s ease}.bc.hit .f{background:linear-gradient(180deg,#8d9150,var(--olive))}.bc .f.fut{background:var(--soft)}.bc .mk{position:absolute;left:0;right:0;border-top:1.5px dashed var(--mute)}.bc .v{font-size:11px;color:var(--mute);position:absolute}.xl{display:flex;gap:4px}.xl span{flex:1;text-align:center;font-size:11px;color:var(--mute);overflow:hidden;white-space:nowrap}.sr{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr) auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}</style>
+ <div class="ph"><div><h1>Evolução</h1><p>Horas, questões e matérias por semana, mês ou ano.</p></div><div class="row" style="align-items:center"><div class="tabs" data-per>${[['semana','Semana'],['mes','Mês'],['ano','Ano']].map(([k, v]) => `<button data-p="${k}">${v}</button>`).join('')}</div><button class="ib" data-pp aria-label="Anterior">${ic('chevl')}</button><b data-pl class="serif" style="font-size:20px"></b><button class="ib" data-pn aria-label="Próximo">${ic('chev')}</button></div></div>
+ <div class="g3" data-k style="margin-bottom:18px"></div>
+ <div class="card" style="margin-bottom:18px"><h3>Horas de estudo</h3><p class="mute">Tracejado: meta. Verde-oliva: bateu a meta.</p><div class="bars" data-b></div><div class="xl" data-x></div></div>
+ <div class="g2"><div class="card"><h3>Horas por matéria x meta</h3><p class="mute">Meta proporcional aos dias já passados. O que está mais atrás aparece primeiro.</p><div data-sh></div></div><div class="card"><h3>Questões por matéria</h3><p class="mute">Total e percentual de acerto no período.</p><div data-sq></div></div></div></div>`,
+ mount(el){
+  el.querySelector('[data-per]').onclick = e => { const b = e.target.closest('[data-p]'); if (b){ ui.evoPer = b.dataset.p; this.update(el); } };
+  const sh = n => { const a = ui.evoAnchor; ui.evoAnchor = ui.evoPer === 'semana' ? addDays(a, 7 * n) : ui.evoPer === 'mes' ? new Date(a.getFullYear(), a.getMonth() + n, 1) : new Date(a.getFullYear() + n, 0, 1); this.update(el); };
+  el.querySelector('[data-pp]').onclick = () => sh(-1); el.querySelector('[data-pn]').onclick = () => sh(1);
+ },
+ update(el){
+  el.querySelectorAll('[data-p]').forEach(b => b.classList.toggle('on', b.dataset.p === ui.evoPer));
+  const an = ui.evoAnchor, per = ui.evoPer, td = today();
+  const [a, b] = per === 'semana' ? [weekStart(an), addDays(weekStart(an), 6)] : per === 'mes' ? [new Date(an.getFullYear(), an.getMonth(), 1), new Date(an.getFullYear(), an.getMonth() + 1, 0)] : [new Date(an.getFullYear(), 0, 1), new Date(an.getFullYear(), 11, 31)];
+  const A = ymd(a), B = ymd(b);
+  el.querySelector('[data-pl]').textContent = per === 'semana' ? `${a.getDate()}/${pad(a.getMonth() + 1)} – ${b.getDate()}/${pad(b.getMonth() + 1)}` : per === 'mes' ? MESES[a.getMonth()] + ' ' + a.getFullYear() : String(a.getFullYear());
+  const ls = logsIn(A, B), min = ls.reduce((t, l) => t + (+l.min || 0), 0), q = ls.reduce((t, l) => t + (+l.q || 0), 0), ac = ls.reduce((t, l) => t + (+l.a || 0), 0);
+  const end = B < td ? b : parse(td); let days = 0, mt = 0, hit = 0;
+  for (let d = new Date(a); d <= end; d = addDays(d, 1)){ days++; const mm = metaDiaMin(d), dn = minOn(ymd(d)); mt += mm; if (mm && dn >= mm) hit++; }
+  el.querySelector('[data-k]').innerHTML = [['Horas estudadas', fmtH(min), mt ? Math.round(min / mt * 100) + '% da meta de ' + fmtH(mt) : 'sem meta', mt ? min / mt : 0], ['Dias na meta', hit + ' de ' + days, 'dias em que bateu as horas', days ? hit / days : 0], ['Questões', String(q), q ? Math.round(ac / q * 100) + '% de acerto' : 'nenhuma registrada', q ? ac / q : 0]].map(k => `<div class="card" style="display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:12px;align-items:center"><div><span class="lbl">${k[0]}</span><div class="serif" style="font-size:38px;font-weight:600">${esc(k[1])}</div><span class="mute">${esc(k[2])}</span></div>${ring(k[3], Math.round(clamp(k[3], 0, 9.99) * 100) + '%', '', 'var(--wine)', 88)}</div>`).join('');
+  const cols = [];
+  if (per === 'ano') for (let m = 0; m < 12; m++){ const s = new Date(a.getFullYear(), m, 1), e = new Date(a.getFullYear(), m + 1, 0); let mm = 0; for (let d = new Date(s); d <= e; d = addDays(d, 1)) mm += metaDiaMin(d); cols.push({l: MESES[m].slice(0, 3), v: logsIn(ymd(s), ymd(e)).reduce((t, l) => t + (+l.min || 0), 0), meta: mm, fut: ymd(s) > td}); }
+  else for (let d = new Date(a); d <= b; d = addDays(d, 1)){ const k = ymd(d); cols.push({l: per === 'semana' ? DS[d.getDay()] + ' ' + d.getDate() : String(d.getDate()), v: minOn(k), meta: metaDiaMin(d), fut: k > td}); }
+  const mx = Math.max(1, ...cols.map(c => Math.max(c.v, c.meta)));
+  el.querySelector('[data-b]').innerHTML = cols.map(c => `<div class="bc${c.meta && c.v >= c.meta ? ' hit' : ''}" title="${esc(c.l)}: ${fmtH(c.v)} de ${fmtH(c.meta)}"><span class="mk" style="bottom:${c.meta / mx * 100}%"></span>${c.v && cols.length <= 12 ? `<span class="v" style="bottom:calc(${c.v / mx * 100}% + 4px)">${fmtH(c.v)}</span>` : ''}<span class="f${c.fut ? ' fut' : ''}" style="height:${c.v / mx * 100}%"></span></div>`).join('');
+  el.querySelector('[data-x]').innerHTML = cols.map((c, i) => `<span>${per === 'mes' && i % 3 ? '' : esc(c.l)}</span>`).join('');
+  const by = {}; ls.forEach(l => { const o = by[l.sub] ||= {m:0, q:0, a:0}; o.m += +l.min || 0; o.q += +l.q || 0; o.a += +l.a || 0; });
+  const all = [...S.settings.subs]; Object.keys(by).forEach(n => { if (!all.some(s => s.n === n)) all.push({n, h:0, p:false, c:'#9a8a8b'}); });
+  const wk = days / 7;
+  const rh = all.map(s => { const dn = by[s.n]?.m || 0, gl = s.h * 60 * wk; return {s, dn, gl, f: gl ? dn / gl : (dn ? 1 : 0)}; }).sort((x, y) => (y.s.p - x.s.p) || (x.f - y.f));
+  el.querySelector('[data-sh]').innerHTML = rh.map(r => `<div class="sr"><span>${esc(r.s.n)}${r.s.p ? ' <span class="pill" style="background:var(--wine);color:var(--onw);font-size:11px">foco</span>' : ''}</span>${bar(r.f, r.f >= 1 ? 'ol' : '')}<span class="mute">${fmtH(r.dn)}${r.gl ? ' / ' + fmtH(r.gl) : ''}</span></div>`).join('');
+  const rq = all.filter(s => by[s.n]?.q).map(s => ({s, q: by[s.n].q, p: by[s.n].a / by[s.n].q})).sort((x, y) => y.q - x.q), mq = Math.max(1, ...rq.map(r => r.q));
+  el.querySelector('[data-sq]').innerHTML = rq.length ? rq.map(r => `<div class="sr"><span>${esc(r.s.n)}</span>${bar(r.q / mq)}<span class="mute">${r.q} · <b style="color:${r.p >= .7 ? 'var(--ok)' : r.p >= .5 ? 'var(--mid)' : 'var(--bad)'}">${Math.round(r.p * 100)}%</b></span></div>`).join('') : '<div class="empty">Nenhuma questão registrada no período.</div>';
+ }
+};
+
+/* ---- Caderno de questões ---- */
+const DIFF = {facil:['Fácil','var(--ok)'], medio:['Médio','var(--mid)'], dificil:['Difícil','var(--bad)']};
+const WHY = {desatencao:'Desatenção', conteudo:'Falta de conteúdo', interpretacao:'Interpretação', tempo:'Falta de tempo'};
+const diffDot = k => `<span class="pill" style="background:transparent;border:1px solid var(--line)"><span class="dot" style="background:${DIFF[k]?.[1] || 'var(--mute)'}"></span>${DIFF[k]?.[0] || '–'}</span>`;
+function questDlg(q = {}){
+ const f = openDlg(`<h3>${q.id ? 'Editar questão' : 'Nova questão'}</h3><div class="two"><label class="f">Matéria<select name="sub">${subOpts(q.sub)}</select></label><label class="f">Assunto<input name="topic" value="${esc(q.topic || '')}" placeholder="Ex.: Interferência de ondas"></label></div>
+ <label class="f">Enunciado ou resumo da questão<textarea name="text" rows="3">${esc(q.text || '')}</textarea></label>
+ <label class="f">Foto da questão ${q.img ? '(já tem uma; escolha outra para trocar)' : '(opcional)'}<input type="file" name="img" accept="image/*"></label>
+ <div class="two"><label class="f">Como foi para mim<select name="diff">${Object.entries(DIFF).map(([k, v]) => `<option value="${k}"${(q.diff || 'medio') === k ? ' selected' : ''}>${v[0]}</option>`).join('')}</select></label><label class="f">Resultado<select name="res"><option value="errei"${q.res !== 'acertei' && q.res !== 'chute' ? ' selected' : ''}>Errei</option><option value="chute"${q.res === 'chute' ? ' selected' : ''}>Acertei no chute</option><option value="acertei"${q.res === 'acertei' ? ' selected' : ''}>Acertei</option></select></label></div>
+ <label class="f" data-why>Motivo do erro<select name="why">${Object.entries(WHY).map(([k, v]) => `<option value="${k}"${q.why === k ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+ <label class="f">O certo (resolução ou lição)<textarea name="ans" rows="3">${esc(q.ans || '')}</textarea></label>
+ <div class="two"><label class="f">Origem<input name="src" value="${esc(q.src || '')}" placeholder="Ex.: ACAFE Verão 2027, Q34"></label><label class="f">Revisar em<input type="date" name="review" value="${esc(q.review || ymd(addDays(new Date(), 7)))}"></label></div>
+ <div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p" data-save>Salvar</button></div>`,
+ async f => { f.querySelector('[data-save]').disabled = true; let img = q.img || ''; try { if (f.img.files[0]) img = await uploadImg(f.img.files[0]); } catch(e){ toast('Não consegui enviar a foto.'); }
+  put('questions', {...q, sub:f.sub.value, topic:f.topic.value.trim(), text:f.text.value.trim(), img, diff:f.diff.value, res:f.res.value, why: f.res.value === 'acertei' ? '' : f.why.value, ans:f.ans.value.trim(), src:f.src.value.trim(), review:f.review.value, reviewed: !!q.reviewed, date: q.date || today(), at: q.at || Date.now()}); });
+ const sw = () => f.querySelector('[data-why]').hidden = f.res.value === 'acertei'; f.res.onchange = sw; sw();
+}
+P.questoes = {
+ title:'Caderno de questões',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Caderno de questões</h1><p>Guarde as questões que errou ou chutou, com foto, dificuldade e motivo. Revise na data marcada.</p></div><button class="btn p" data-new>${ic('camera')}Nova questão</button></div>
+ <div class="g3" data-k style="margin-bottom:18px"></div>
+ <div class="card" style="margin-bottom:18px"><div class="row"><label class="f" style="flex:1">Matéria<select data-f="sub"><option value="">Todas</option></select></label><label class="f" style="flex:1">Dificuldade<select data-f="diff"><option value="">Todas</option>${Object.entries(DIFF).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('')}</select></label><label class="f" style="flex:1">Motivo<select data-f="why"><option value="">Todos</option>${Object.entries(WHY).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label><label class="f" style="flex:1">Situação<select data-f="st"><option value="">Todas</option><option value="revisar">Para revisar agora</option><option value="revisada">Revisadas</option></select></label></div></div>
+ <div class="g2" data-l></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => questDlg();
+  el.querySelectorAll('[data-f]').forEach(s => s.onchange = () => { ui.qF[s.dataset.f] = s.value; this.update(el); });
+  el.querySelector('[data-l]').addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (!b) return; const q = getDoc('questions', b.dataset.id);
+   if (b.dataset.a === 'ed') questDlg(q); if (b.dataset.a === 'rm') confirmDel(q.topic || 'esta questão', () => del('questions', q.id));
+   if (b.dataset.a === 'rev') put('questions', {...q, reviewed:true, reviewedAt: today()});
+   if (b.dataset.a === 'again') put('questions', {...q, reviewed:false, review: ymd(addDays(new Date(), 7))}); });
+ },
+ update(el){
+  const td = today(), qs = S.questions, f = ui.qF;
+  const s = el.querySelector('[data-f=sub]'); s.innerHTML = '<option value="">Todas</option>' + subOpts(f.sub); s.value = f.sub;
+  const errs = qs.filter(q => q.res !== 'acertei'), cnt = {}; errs.forEach(q => q.why && (cnt[q.why] = (cnt[q.why] || 0) + 1));
+  const due = qs.filter(q => !q.reviewed && q.review && q.review <= td).length;
+  el.querySelector('[data-k]').innerHTML = `<div class="card wine"><span class="lbl" style="color:#f2dcd9">Para revisar agora</span><div class="serif" style="font-size:44px">${due}</div><span class="mute">de ${qs.length} questões no caderno</span></div>
+  <div class="card" style="grid-column:span 2"><span class="lbl">Por que estou errando</span><div class="grid" style="gap:10px;margin-top:10px">${Object.entries(WHY).map(([k, v]) => `<div class="sr" style="display:grid;grid-template-columns:150px minmax(0,1fr) 40px;gap:10px;align-items:center"><span>${v}</span>${bar(errs.length ? (cnt[k] || 0) / errs.length : 0)}<b class="serif" style="font-size:20px;text-align:right">${cnt[k] || 0}</b></div>`).join('')}</div></div>`;
+  let ls = qs.filter(q => (!f.sub || q.sub === f.sub) && (!f.diff || q.diff === f.diff) && (!f.why || q.why === f.why) && (!f.st || (f.st === 'revisar' ? !q.reviewed && q.review <= td : q.reviewed)));
+  ls.sort((a, b) => (a.reviewed - b.reviewed) || (a.review || '').localeCompare(b.review || ''));
+  el.querySelector('[data-l]').innerHTML = ls.length ? ls.map(q => { const im = imgSrc(q.img); return `<div class="card" data-id="${esc(q.id)}" style="display:grid;gap:10px;align-content:start">
+   <div class="row" style="justify-content:space-between;align-items:center"><span class="pill"><span class="dot" style="background:${esc(sub(q.sub).c)}"></span>${esc(q.sub)}</span>${diffDot(q.diff)}</div>
+   <h3>${esc(q.topic || 'Questão sem assunto')}</h3>
+   ${im ? `<img src="${esc(im)}" alt="Foto da questão" style="width:100%;border-radius:14px;border:1px solid var(--line)" loading="lazy">` : ''}
+   ${q.text ? `<p style="margin:0;white-space:pre-wrap">${esc(q.text)}</p>` : ''}
+   <div class="row" style="gap:6px"><span class="pill" style="background:${q.res === 'acertei' ? 'var(--soft)' : 'var(--pink)'}">${q.res === 'acertei' ? 'Acertei' : q.res === 'chute' ? 'Acertei no chute' : 'Errei'}</span>${q.why ? `<span class="pill">${esc(WHY[q.why])}</span>` : ''}${q.src ? `<span class="pill" style="background:transparent;border:1px solid var(--line)">${esc(q.src)}</span>` : ''}</div>
+   ${q.ans ? `<details><summary style="cursor:pointer;font-weight:600;color:var(--wine)">Ver o certo</summary><p style="margin:8px 0 0;white-space:pre-wrap">${esc(q.ans)}</p></details>` : ''}
+   <div class="row" style="justify-content:space-between;align-items:center"><span class="mute">${q.reviewed ? 'Revisada' : q.review ? (q.review <= td ? '<b style="color:var(--bad)">Revisar agora</b>' : 'Revisar em ' + esc(fmtD(q.review))) : ''}</span><span class="acts">${q.reviewed ? `<button class="btn s g" data-a="again" data-id="${esc(q.id)}">Revisar de novo</button>` : `<button class="btn s o" data-a="rev" data-id="${esc(q.id)}">Revisada</button>`}<button class="ib" data-a="ed" data-id="${esc(q.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(q.id)}" aria-label="Apagar">${ic('trash')}</button></span></div></div>`; }).join('') : '<div class="empty">Nenhuma questão com esses filtros.</div>';
+ }
+};
+
+/* ---- Redação ---- */
+const PARTS = {
+ intro:['Introdução', ['Tese pouco clara','Contextualização fraca','Não anunciou os argumentos','Sem repertório','Muito longa']],
+ dev:['Desenvolvimento', ['Argumento superficial','Repertório genérico ou ausente','Pouca coesão entre parágrafos','Fuga parcial ao tema','Desvio da norma-padrão','Repetição de ideias']],
+ concl:['Conclusão', ['Não retomou a tese','Proposta incompleta','Conclusão apressada','Ideia nova na conclusão']]
+};
+const CRIT = [['c1','Adequação à proposta'],['c2','Norma-padrão'],['c3','Coerência e coesão'],['c4','Argumentação e estilo']];
+const RTYPES = ['Dado ou pesquisa','Citação','Lei ou documento','Fato histórico','Livro, filme ou série','Conceito de autor','Outro'];
+function essayDlg(r = {}){
+ openDlg(`<h3>${r.id ? 'Editar redação' : 'Nova redação'}</h3><div class="two"><label class="f">Data<input type="date" name="date" value="${esc(r.date || today())}"></label><label class="f">Eixo temático<select name="eixo"><option value="">Sem eixo</option>${S.eixos.map(e => `<option value="${esc(e.id)}"${r.eixo === e.id ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}</select></label></div>
+ <label class="f">Tema<input name="tema" required value="${esc(r.tema || '')}"></label>
+ <p class="lbl" style="margin:4px 0 0">Notas por critério (0 a 2,5 cada, como na ACAFE)</p><div class="two">${CRIT.map(([k, n]) => `<label class="f">${n}<input type="number" name="${k}" min="0" max="2.5" step="0.25" value="${esc(r[k] ?? '')}"></label>`).join('')}</div>
+ ${Object.entries(PARTS).map(([k, [n, tags]]) => `<fieldset style="border:1px solid var(--line);border-radius:14px;padding:12px"><legend class="lbl" style="padding:0 6px">${n}: o que errei</legend><div class="row" style="gap:6px">${tags.map(t => `<label class="pill" style="cursor:pointer"><input type="checkbox" name="${k}" value="${esc(t)}"${(r[k] || []).includes(t) ? ' checked' : ''} style="width:16px;height:16px;min-height:16px;accent-color:var(--wine)">${esc(t)}</label>`).join('')}</div><textarea name="${k}Note" rows="2" placeholder="Comentário sobre a ${n.toLowerCase()}" style="margin-top:8px">${esc(r[k + 'Note'] || '')}</textarea></fieldset>`).join('')}
+ <label class="f">O que melhorar na próxima<textarea name="general" rows="2">${esc(r.general || '')}</textarea></label>
+ <div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { const o = {...r, date:f.date.value, eixo:f.eixo.value, tema:f.tema.value.trim(), general:f.general.value.trim(), at:r.at || Date.now()};
+  CRIT.forEach(([k]) => o[k] = f[k].value === '' ? null : clamp(+f[k].value, 0, 2.5));
+  Object.keys(PARTS).forEach(k => { o[k] = [...f.querySelectorAll(`input[name=${k}]:checked`)].map(x => x.value); o[k + 'Note'] = f[k + 'Note'].value.trim(); });
+  const vals = CRIT.map(([k]) => o[k]).filter(v => v != null); o.nota = vals.length === 4 ? vals.reduce((a, b) => a + b, 0) : null;
+  put('essays', o); });
+}
+function repDlg(rp = {}){
+ openDlg(`<h3>${rp.id ? 'Editar repertório' : 'Novo repertório'}</h3><label class="f">Eixo<select name="eixo" required>${S.eixos.map(e => `<option value="${esc(e.id)}"${(rp.eixo || ui.eixo) === e.id ? ' selected' : ''}>${esc(e.name)}</option>`).join('')}</select></label><div class="two"><label class="f">Título<input name="ttl" required value="${esc(rp.title || '')}" placeholder="Ex.: OMS sobre saúde mental"></label><label class="f">Tipo<select name="kind">${RTYPES.map(t => `<option${rp.kind === t ? ' selected' : ''}>${t}</option>`).join('')}</select></label></div><label class="f">Repertório (o que usar na redação)<textarea name="text" rows="5">${esc(rp.text || '')}</textarea></label><label class="f">Fonte<input name="src" value="${esc(rp.src || '')}"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { put('repertorios', {...rp, eixo:f.eixo.value, title:f.ttl.value.trim(), kind:f.kind.value, text:f.text.value.trim(), src:f.src.value.trim(), at:rp.at || Date.now()}); ui.eixo = f.eixo.value; });
+}
+const EIXOS_SUG = ['Saúde e medicina','Tecnologia e sociedade','Educação','Meio ambiente','Direitos humanos e cidadania','Trabalho e economia','Cultura e comunicação','Violência e segurança'];
+P.redacao = {
+ title:'Redação',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Redação</h1><p>Suas redações, a evolução da nota e os repertórios por eixo temático.</p></div><div class="tabs" data-rt><button data-t="redacoes">Minhas redações</button><button data-t="evolucao">Evolução</button><button data-t="repertorios">Repertórios</button></div></div><div data-c></div></div>`,
+ mount(el){
+  el.querySelector('[data-rt]').onclick = e => { const b = e.target.closest('[data-t]'); if (b){ ui.redTab = b.dataset.t; this.update(el); } };
+  el.querySelector('[data-c]').addEventListener('click', e => {
+   const b = e.target.closest('button[data-a]'); if (!b) return; const a = b.dataset.a, id = b.dataset.id;
+   if (a === 'newr') essayDlg(); if (a === 'edr') essayDlg(getDoc('essays', id)); if (a === 'rmr') confirmDel(getDoc('essays', id).tema, () => del('essays', id));
+   if (a === 'eixo'){ ui.eixo = id; this.update(el); }
+   if (a === 'newe') openDlg(`<h3>Novo eixo temático</h3><label class="f">Nome do eixo<input name="n" required placeholder="Ex.: Saúde e medicina"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Criar</button></div>`, f => { const o = {id:uid(), name:f.n.value.trim(), at:Date.now()}; put('eixos', o); ui.eixo = o.id; });
+   if (a === 'rene'){ const ex = getDoc('eixos', id); openDlg(`<h3>Renomear eixo</h3><label class="f">Nome<input name="n" required value="${esc(ex.name)}"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`, f => put('eixos', {...ex, name:f.n.value.trim()})); }
+   if (a === 'rme'){ const ex = getDoc('eixos', id), n = S.repertorios.filter(r => r.eixo === id).length; confirmDel(`${ex.name}${n ? ' e seus ' + n + ' repertórios' : ''}`, () => { S.repertorios.filter(r => r.eixo === id).forEach(r => del('repertorios', r.id)); del('eixos', id); ui.eixo = null; }); }
+   if (a === 'sug'){ EIXOS_SUG.forEach((n, i) => put('eixos', {id:uid(), name:n, at:Date.now() + i})); }
+   if (a === 'newp'){ if (!S.eixos.length){ toast('Crie um eixo primeiro.'); return; } repDlg(); }
+   if (a === 'edp') repDlg(getDoc('repertorios', id)); if (a === 'rmp') confirmDel(getDoc('repertorios', id).title, () => del('repertorios', id));
+  });
+ },
+ update(el){
+  el.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === ui.redTab));
+  const c = el.querySelector('[data-c]'), E = S.essays.slice().sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+  const nm = id => S.eixos.find(e => e.id === id)?.name || '';
+  if (ui.redTab === 'redacoes'){
+   c.innerHTML = `<div class="row" style="justify-content:end;margin-bottom:14px"><button class="btn p" data-a="newr">${ic('plus')}Nova redação</button></div><div class="g2">${E.length ? E.slice().reverse().map(r => `<div class="card" data-id="${esc(r.id)}" style="display:grid;gap:10px;align-content:start"><div class="row" style="justify-content:space-between;align-items:start;flex-wrap:nowrap"><div><span class="mute">${esc(fmtD(r.date))}${r.eixo ? ' · ' + esc(nm(r.eixo)) : ''}</span><h3 style="margin-top:4px">${esc(r.tema)}</h3></div><div style="width:84px;flex:none">${ring((r.nota ?? 0) / 10, r.nota != null ? String(r.nota.toFixed(1)).replace('.', ',') : '–', 'de 10', (r.nota ?? 0) >= 7 ? 'var(--olive)' : 'var(--wine)', 84)}</div></div>
+    <div class="grid" style="gap:6px">${CRIT.map(([k, n]) => `<div style="display:grid;grid-template-columns:150px minmax(0,1fr) 36px;gap:8px;align-items:center;font-size:13.5px"><span class="mute">${n}</span>${bar((r[k] ?? 0) / 2.5)}<span>${r[k] != null ? String(r[k]).replace('.', ',') : '–'}</span></div>`).join('')}</div>
+    ${Object.entries(PARTS).map(([k, [n]]) => (r[k]?.length || r[k + 'Note']) ? `<div><span class="lbl">${n}</span><div class="row" style="gap:6px;margin-top:4px">${(r[k] || []).map(t => `<span class="pill" style="background:var(--pink)">${esc(t)}</span>`).join('')}</div>${r[k + 'Note'] ? `<p class="mute" style="margin:4px 0 0">${esc(r[k + 'Note'])}</p>` : ''}</div>` : '').join('')}
+    ${r.general ? `<p style="margin:0"><b>Melhorar:</b> ${esc(r.general)}</p>` : ''}<div class="row" style="justify-content:end"><button class="ib" data-a="edr" data-id="${esc(r.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rmr" data-id="${esc(r.id)}" aria-label="Apagar">${ic('trash')}</button></div></div>`).join('') : '<div class="empty">Registre sua primeira redação corrigida, com as notas dos 4 critérios e o que errou em cada parte.</div>'}</div>`;
+  } else if (ui.redTab === 'evolucao'){
+   const N = E.filter(r => r.nota != null), W = 640, H = 240, pl = 36, pb = 28;
+   const xs = i => pl + (N.length < 2 ? (W - pl - 16) / 2 : i * (W - pl - 16) / (N.length - 1)), ysc = v => H - pb - v / 10 * (H - pb - 12);
+   let svg = [0, 2, 4, 6, 8, 10].map(v => `<line x1="${pl}" x2="${W - 8}" y1="${ysc(v)}" y2="${ysc(v)}" stroke="var(--line)"/><text x="${pl - 8}" y="${ysc(v) + 4}" text-anchor="end" font-size="11" fill="var(--mute)">${v}</text>`).join('');
+   svg += `<line x1="${pl}" x2="${W - 8}" y1="${ysc(7)}" y2="${ysc(7)}" stroke="var(--olive)" stroke-dasharray="5 5"/><text x="${W - 10}" y="${ysc(7) - 6}" text-anchor="end" font-size="11" fill="var(--olive)">meta 7</text>`;
+   if (N.length) svg += `<polyline fill="none" stroke="var(--wine)" stroke-width="2.5" points="${N.map((r, i) => xs(i) + ',' + ysc(r.nota)).join(' ')}"/>` + N.map((r, i) => `<circle cx="${xs(i)}" cy="${ysc(r.nota)}" r="5" fill="var(--card)" stroke="var(--wine)" stroke-width="2.5"><title>${esc(r.tema)}: ${r.nota}</title></circle><text x="${xs(i)}" y="${H - 8}" text-anchor="middle" font-size="10.5" fill="var(--mute)">${esc(fmtD(r.date))}</text>`).join('');
+   const avg = k => { const v = E.map(r => r[k]).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+   const freq = k => { const m = {}; E.forEach(r => (r[k] || []).forEach(t => m[t] = (m[t] || 0) + 1)); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+   c.innerHTML = `<div class="card" style="margin-bottom:18px"><h3>Nota ao longo do tempo</h3>${N.length ? `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;margin-top:10px" role="img" aria-label="Notas das redações ao longo do tempo">${svg}</svg>` : '<div class="empty" style="margin-top:12px">Registre redações com as 4 notas para ver o gráfico.</div>'}</div>
+   <div class="g2" style="margin-bottom:18px"><div class="card"><h3>Média por critério</h3><p class="mute">Cada critério vale até 2,5. O mais baixo é o que mais rende melhorar.</p><div class="grid" style="gap:12px;margin-top:8px">${CRIT.map(([k, n]) => { const a = avg(k); return `<div><div class="row" style="justify-content:space-between;margin-bottom:6px"><span>${n}</span><b class="serif" style="font-size:20px">${a != null ? a.toFixed(2).replace('.', ',') : '–'}</b></div>${bar((a || 0) / 2.5)}</div>`; }).join('')}</div></div>
+   <div class="card"><h3>Onde mais erro</h3><p class="mute">Somando todas as redações</p>${Object.entries(PARTS).map(([k, [n]]) => { const fr = freq(k); return `<p class="lbl" style="margin:14px 0 6px">${n}</p>${fr.length ? fr.map(([t, v]) => `<div style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 28px;gap:8px;align-items:center;font-size:14px;padding:3px 0"><span>${esc(t)}</span>${bar(v / E.length)}<b>${v}</b></div>`).join('') : '<span class="mute">Nada marcado.</span>'}`; }).join('')}</div></div>`;
+  } else {
+   if (ui.eixo && !getDoc('eixos', ui.eixo)) ui.eixo = null; if (!ui.eixo && S.eixos.length) ui.eixo = S.eixos.slice().sort((a, b) => (a.at || 0) - (b.at || 0))[0].id;
+   const ex = S.eixos.slice().sort((a, b) => (a.at || 0) - (b.at || 0)), reps = S.repertorios.filter(r => r.eixo === ui.eixo).sort((a, b) => (b.at || 0) - (a.at || 0));
+   c.innerHTML = `<div style="display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:18px" class="repw"><style>@media(max-width:760px){.repw{grid-template-columns:minmax(0,1fr)!important}}</style>
+   <div class="card" style="align-self:start"><div class="ch"><h3>Eixos</h3><button class="btn s p" data-a="newe">${ic('plus')}Eixo</button></div><div class="grid" style="gap:4px">${ex.length ? ex.map(e => `<div class="row" style="flex-wrap:nowrap;align-items:center;gap:2px"><button class="nv${e.id === ui.eixo ? ' on' : ''}" data-a="eixo" data-id="${esc(e.id)}" style="flex:1;border:0;cursor:pointer;text-align:left;background:${e.id === ui.eixo ? 'var(--wine)' : 'transparent'}"><span class="nm">${esc(e.name)}</span><span class="cnt">${S.repertorios.filter(r => r.eixo === e.id).length}</span></button><button class="ib" data-a="rene" data-id="${esc(e.id)}" aria-label="Renomear">${ic('edit')}</button><button class="ib" data-a="rme" data-id="${esc(e.id)}" aria-label="Apagar eixo">${ic('trash')}</button></div>`).join('') : `<div class="empty">Nenhum eixo ainda.</div><button class="btn g s" data-a="sug">Adicionar eixos sugeridos</button>`}</div></div>
+   <div><div class="ch"><h2>${esc(nm(ui.eixo) || 'Repertórios')}</h2><button class="btn p" data-a="newp">${ic('plus')}Novo repertório</button></div><div class="g2">${reps.length ? reps.map(r => `<div class="card" data-id="${esc(r.id)}" style="display:grid;gap:8px;align-content:start"><span class="pill" style="justify-self:start">${esc(r.kind)}</span><h3>${esc(r.title)}</h3>${r.text ? `<p style="margin:0;white-space:pre-wrap">${esc(r.text)}</p>` : ''}${r.src ? `<p class="mute" style="margin:0">Fonte: ${esc(r.src)}</p>` : ''}<div class="row" style="justify-content:end"><button class="ib" data-a="edp" data-id="${esc(r.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rmp" data-id="${esc(r.id)}" aria-label="Apagar">${ic('trash')}</button></div></div>`).join('') : `<div class="empty">${S.eixos.length ? 'Nenhum repertório neste eixo. Adicione dados, citações, leis e obras que você pode usar.' : 'Crie um eixo temático à esquerda para começar.'}</div>`}</div></div></div>`;
+  }
+ }
+};
+
+/* ---- Feynman ---- */
+function feyDlg(f0 = {}){
+ openDlg(`<h3>${f0.id ? 'Editar explicação' : 'Praticar a técnica Feynman'}</h3><div class="two"><label class="f">1. Conceito<input name="ttl" required value="${esc(f0.title || '')}" placeholder="Ex.: Lei de Faraday"></label><label class="f">Matéria<select name="sub">${subOpts(f0.sub)}</select></label></div><label class="f">2. Minha explicação simples, como para uma criança<textarea name="exp" rows="5">${esc(f0.exp || '')}</textarea></label><label class="f">3. Onde travei (lacunas)<textarea name="gap" rows="3">${esc(f0.gap || '')}</textarea></label><label class="f">4. Versão final, curta e com analogia<textarea name="fin" rows="3">${esc(f0.fin || '')}</textarea></label><label class="row" style="align-items:center;gap:8px"><input type="checkbox" class="chk" name="ok"${f0.ok ? ' checked' : ''}>Já consigo explicar sem travar</label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => put('feynman', {...f0, title:f.ttl.value.trim(), sub:f.sub.value, exp:f.exp.value.trim(), gap:f.gap.value.trim(), fin:f.fin.value.trim(), ok:f.ok.checked, at:f0.at || Date.now()}));
+}
+P.feynman = {
+ title:'Técnica Feynman',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Técnica Feynman</h1><p>Se você não consegue explicar algo de forma simples, ainda não entendeu.</p></div><button class="btn p" data-new>${ic('bulb')}Praticar agora</button></div>
+ <div class="g3" style="margin-bottom:22px">${[['Escolha o conceito','Escreva o nome no topo, por exemplo "Lei de Faraday".'],['Explique para uma criança','Sem olhar o material, com palavras simples e um exemplo do dia a dia.'],['Ache as lacunas','Onde travou ou usou termo difícil? Volte ao material só nesse ponto.'],['Simplifique','Reescreva mais curto, com uma analogia. Depois transforme em flashcard.']].map((s, i) => `<div class="card${i === 1 ? ' wine' : ''}"><div class="serif" style="font-size:46px;line-height:1;color:${i === 1 ? 'var(--onw)' : 'var(--wine)'}">${i + 1}</div><h3 style="margin:8px 0 6px">${s[0]}</h3><p style="margin:0" class="${i === 1 ? '' : 'mute'}">${s[1]}</p></div>`).join('')}</div>
+ <div class="ch"><h2>Minhas explicações</h2><select data-fs style="width:auto" aria-label="Filtrar por matéria"><option value="">Todas as matérias</option></select></div><div class="g2" data-l></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => feyDlg(); el.querySelector('[data-fs]').onchange = () => this.update(el);
+  el.querySelector('[data-l]').addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (!b) return; const f = getDoc('feynman', b.dataset.id); if (b.dataset.a === 'ed') feyDlg(f); if (b.dataset.a === 'rm') confirmDel(f.title, () => del('feynman', f.id)); });
+ },
+ update(el){
+  const s = el.querySelector('[data-fs]'), v = s.value; s.innerHTML = '<option value="">Todas as matérias</option>' + subOpts(v); s.value = v;
+  const ls = S.feynman.filter(f => !v || f.sub === v).sort((a, b) => (b.at || 0) - (a.at || 0));
+  el.querySelector('[data-l]').innerHTML = ls.length ? ls.map(f => `<div class="card" data-id="${esc(f.id)}" style="display:grid;gap:8px;align-content:start"><div class="row" style="justify-content:space-between;align-items:center"><span class="pill"><span class="dot" style="background:${esc(sub(f.sub).c)}"></span>${esc(f.sub)}</span>${f.ok ? '<span class="pill" style="background:var(--olive);color:#fbf8f0">domino</span>' : '<span class="pill" style="background:var(--pink)">praticando</span>'}</div><h3>${esc(f.title)}</h3>${f.fin ? `<p style="margin:0;font-style:italic">${esc(f.fin)}</p>` : f.exp ? `<p style="margin:0">${esc(f.exp)}</p>` : ''}${f.gap ? `<p class="mute" style="margin:0"><b>Lacunas:</b> ${esc(f.gap)}</p>` : ''}<div class="row" style="justify-content:end"><button class="ib" data-a="ed" data-id="${esc(f.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(f.id)}" aria-label="Apagar">${ic('trash')}</button></div></div>`).join('') : '<div class="empty">Nenhuma explicação ainda. Comece pelo último assunto de Física que você estudou.</div>';
+ }
+};
+
+/* ---- Leitura ---- */
+function bookDlg(b = {}){
+ openDlg(`<h3>${b.id ? 'Editar livro' : 'Novo livro'}</h3><label class="f">Título<input name="ttl" required value="${esc(b.title || '')}"></label><div class="two"><label class="f">Autor<input name="author" value="${esc(b.author || '')}"></label><label class="f">Tipo<select name="kind"><option value="vestibular"${b.kind === 'vestibular' ? ' selected' : ''}>Obra do vestibular</option><option value="pessoal"${b.kind !== 'vestibular' ? ' selected' : ''}>Leitura pessoal</option></select></label></div><div class="two"><label class="f">Total de páginas<input type="number" name="pages" min="0" value="${+b.pages || ''}"></label><label class="f">Página atual<input type="number" name="cur" min="0" value="${+b.cur || 0}"></label></div><div class="two"><label class="f">Situação<select name="status">${[['quero','Quero ler'],['lendo','Lendo'],['lido','Lido']].map(([k, v]) => `<option value="${k}"${(b.status || 'quero') === k ? ' selected' : ''}>${v}</option>`).join('')}</select></label><label class="f">Terminar até<input type="date" name="due" value="${esc(b.due || '')}"></label></div><label class="f">Anotações, personagens, temas<textarea name="notes" rows="4">${esc(b.notes || '')}</textarea></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`,
+ f => { let st = f.status.value, cur = +f.cur.value || 0, pg = +f.pages.value || 0; if (pg && cur >= pg) st = 'lido'; put('books', {...b, title:f.ttl.value.trim(), author:f.author.value.trim(), kind:f.kind.value, pages:pg, cur, status:st, due:f.due.value, notes:f.notes.value.trim(), at:b.at || Date.now()}); });
+}
+P.leitura = {
+ title:'Leitura',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Leitura</h1><p data-sum></p></div><button class="btn p" data-new>${ic('plus')}Novo livro</button></div><div class="tabs" data-bf style="margin-bottom:18px">${[['todos','Todos'],['vestibular','Vestibular'],['pessoal','Pessoais'],['lendo','Lendo'],['lido','Lidos']].map(([k, v]) => `<button data-f="${k}">${v}</button>`).join('')}</div><div class="g2" data-l></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => bookDlg();
+  el.querySelector('[data-bf]').onclick = e => { const b = e.target.closest('[data-f]'); if (b){ ui.bookF = b.dataset.f; this.update(el); } };
+  el.querySelector('[data-l]').addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (!b) return; const bk = getDoc('books', b.dataset.id);
+   if (b.dataset.a === 'ed') bookDlg(bk); if (b.dataset.a === 'rm') confirmDel(bk.title, () => del('books', bk.id));
+   if (b.dataset.a === 'pg') openDlg(`<h3>${esc(bk.title)}</h3><label class="f">Em que página você está?<input type="number" name="c" min="0" value="${+bk.cur || 0}"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Salvar</button></div>`, f => { const c = +f.c.value || 0; put('books', {...bk, cur:c, status: +bk.pages && c >= +bk.pages ? 'lido' : 'lendo'}); }); });
+ },
+ update(el){
+  el.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b.dataset.f === ui.bookF));
+  const f = ui.bookF, ls = S.books.filter(b => f === 'todos' || b.kind === f || b.status === f).sort((a, b) => ({lendo:0, quero:1, lido:2}[a.status || 'quero'] - {lendo:0, quero:1, lido:2}[b.status || 'quero']));
+  const vest = S.books.filter(b => b.kind === 'vestibular');
+  el.querySelector('[data-sum]').textContent = `${S.books.filter(b => b.status === 'lendo').length} lendo · ${S.books.filter(b => b.status === 'lido').length} lidos · obras do vestibular: ${vest.filter(b => b.status === 'lido').length} de ${vest.length}`;
+  el.querySelector('[data-l]').innerHTML = ls.length ? ls.map(b => { const p = +b.pages ? (+b.cur || 0) / +b.pages : (b.status === 'lido' ? 1 : 0); return `<div class="card" data-id="${esc(b.id)}" style="display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;align-items:start"><div style="aspect-ratio:2/3;border-radius:8px;background:${b.kind === 'vestibular' ? 'var(--wine)' : 'var(--olive)'};color:var(--onw);display:grid;place-items:center;padding:6px;text-align:center;font:600 12px/1.15 'Cormorant Garamond',serif;box-shadow:var(--sh)">${esc(b.title.slice(0, 40))}</div><div style="display:grid;gap:8px"><div><span class="pill">${b.kind === 'vestibular' ? 'Vestibular' : 'Pessoal'}</span> <span class="pill" style="background:transparent;border:1px solid var(--line)">${{quero:'Quero ler', lendo:'Lendo', lido:'Lido'}[b.status || 'quero']}</span></div><h3>${esc(b.title)}</h3><span class="mute">${esc(b.author || '')}${b.due ? ' · até ' + esc(fmtD(b.due)) : ''}</span>${bar(p, 'ol')}<div class="row" style="justify-content:space-between;align-items:center"><span class="mute">${+b.cur || 0} de ${+b.pages || '?'} páginas · ${Math.round(p * 100)}%</span><span class="acts"><button class="btn s o" data-a="pg" data-id="${esc(b.id)}">Atualizar página</button><button class="ib" data-a="ed" data-id="${esc(b.id)}" aria-label="Editar">${ic('edit')}</button><button class="ib" data-a="rm" data-id="${esc(b.id)}" aria-label="Apagar">${ic('trash')}</button></span></div>${b.notes ? `<details><summary style="cursor:pointer;color:var(--wine);font-weight:600">Anotações</summary><p style="white-space:pre-wrap;margin:6px 0 0">${esc(b.notes)}</p></details>` : ''}</div></div>`; }).join('') : '<div class="empty">Nenhum livro aqui. Adicione as obras do vestibular quando sair a Matriz de Referência.</div>';
+ }
+};
+
+/* ---- Vision board ---- */
+P.vision = {
+ title:'Vision board',
+ shell:() => `<div class="page"><style>.vb{columns:3 250px;column-gap:16px}.vc{break-inside:avoid;margin-bottom:16px;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}.vc img{display:block;width:100%;height:auto}.vc .in{padding:16px}</style><div class="ph"><div><h1>Vision board</h1><p>Seus sonhos em todas as áreas da vida.</p></div><button class="btn p" data-new>${ic('image')}Adicionar</button></div><div class="vb" data-l></div></div>`,
+ mount(el){
+  el.querySelector('[data-new]').onclick = () => openDlg(`<h3>Novo card</h3><label class="f">Título<input name="t" required placeholder="Ex.: Jaleco da Univille"></label><label class="f">Frase ou detalhe<input name="x" placeholder="Ex.: Aprovada em Medicina em 2027"></label><label class="f">Área<select name="a">${areaOpts()}</select></label><label class="f">Foto<input type="file" name="i" accept="image/*"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p" data-save>Adicionar</button></div>`, async f => { f.querySelector('[data-save]').disabled = true; let img = ''; try { img = await uploadImg(f.i.files[0]); } catch(e){ toast('Não consegui enviar a foto.'); } put('vision', {title:f.t.value.trim(), text:f.x.value.trim(), area:f.a.value, img, at:Date.now()}); });
+  el.querySelector('[data-l]').addEventListener('click', e => { const b = e.target.closest('button[data-a]'); if (b) confirmDel(getDoc('vision', b.dataset.id).title, () => del('vision', b.dataset.id)); });
+ },
+ update(el){
+  el.querySelector('[data-l]').innerHTML = S.vision.length ? S.vision.slice().sort((a, b) => (b.at || 0) - (a.at || 0)).map(v => { const im = imgSrc(v.img); return `<div class="vc" data-id="${esc(v.id)}">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : `<div style="height:8px;background:${esc(area(v.area).c)}"></div>`}<div class="in"><span class="lbl">${esc(v.area)}</span><h3 style="margin-top:4px">${esc(v.title)}</h3>${v.text ? `<p class="serif" style="font-style:italic;font-size:19px;margin:6px 0 0">${esc(v.text)}</p>` : ''}<div class="row" style="justify-content:end;margin-top:8px"><button class="ib" data-a="rm" data-id="${esc(v.id)}" aria-label="Remover">${ic('trash')}</button></div></div></div>`; }).join('') : '<div class="empty">Seu board está vazio. Comece pela aprovação em Medicina.</div>';
+ }
+};
+
+/* ---- Departamento personalizado ---- */
+function depPage(key){
+ return {
+  title: navItem(key)?.name || 'Departamento',
+  shell:() => `<div class="page"><div class="ph"><div><h1 class="row" style="align-items:center;gap:12px"><span style="color:var(--wine)">${ic(navItem(key)?.icon || 'folder')}</span><span data-n></span></h1><p>Tarefas, metas e anotações deste departamento.</p></div><div class="row"><button class="btn g" data-nt>${ic('plus')}Tarefa</button><button class="btn p" data-ng>${ic('plus')}Meta</button></div></div>
+  <div class="g2"><div class="card"><h3>Tarefas</h3><div class="grid" style="gap:8px;margin-top:12px" data-t></div></div><div class="card"><h3>Anotações</h3><textarea data-notes rows="10" style="margin-top:12px" aria-label="Anotações do departamento" placeholder="Escreva aqui. Salva sozinho."></textarea><p class="mute" data-sv style="margin:6px 0 0"></p></div></div><h3 style="margin:26px 0 12px">Metas</h3><div class="g2" data-g></div></div>`,
+  mount(el){
+   el.querySelector('[data-nt]').onclick = () => taskDlg({dep:key, due:''});
+   el.querySelector('[data-ng]').onclick = () => goalDlg({dep:key});
+   bindTaskList(el.querySelector('[data-t]')); bindGoals(el.querySelector('[data-g]'));
+   const ta = el.querySelector('[data-notes]'); let tm;
+   ta.oninput = () => { el.querySelector('[data-sv]').textContent = 'Salvando…'; clearTimeout(tm); tm = setTimeout(() => { put('pages', {...(getDoc('pages', key) || {}), id:key, notes:ta.value}); el.querySelector('[data-sv]').textContent = 'Salvo'; }, 700); };
+  },
+  update(el){
+   el.querySelector('[data-n]').textContent = navItem(key)?.name || 'Departamento';
+   const ts = S.tasks.filter(x => x.dep === key).sort((a, b) => a.done - b.done || (a.due || '9').localeCompare(b.due || '9'));
+   el.querySelector('[data-t]').innerHTML = ts.length ? ts.map(taskRow).join('') : '<div class="empty">Nenhuma tarefa.</div>';
+   const gs = S.goals.filter(g => g.dep === key); el.querySelector('[data-g]').innerHTML = gs.length ? gs.map(goalCard).join('') : '<div class="empty">Nenhuma meta.</div>';
+   const ta = el.querySelector('[data-notes]'); if (document.activeElement !== ta) ta.value = getDoc('pages', key)?.notes || '';
+  }
+ };
+}
+
+/* ---- Ajustes ---- */
+P.ajustes = {
+ title:'Metas e ajustes',
+ shell:() => `<div class="page"><div class="ph"><div><h1>Metas e ajustes</h1><p>Tudo aqui vale para o app inteiro.</p></div></div>
+ <div class="g2"><form class="card grid" data-f1 style="gap:12px;align-content:start"><h3>Metas de estudo</h3><label class="f">Data da prova (ajuste quando sair o edital)<input type="date" name="prova" id="aProva"></label><p class="lbl" style="margin:0">Horas por dia da semana</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:8px">${DS.map((d, i) => `<label class="f">${d}<input type="number" min="0" max="16" step="0.5" name="d${i}" id="aD${i}"></label>`).join('')}</div><label class="f">Questões por dia<input type="number" min="0" name="q" id="aQ"></label><button class="btn p">Salvar metas</button></form>
+ <div class="card grid" style="gap:10px;align-content:start"><h3>Matérias</h3><p class="mute" style="margin:0">Horas por semana, cor e foco. Já vem com o seu plano de estudos.</p><div class="grid" style="gap:8px" data-subs></div><div class="row" style="flex-wrap:nowrap"><input data-ns placeholder="Nova matéria" aria-label="Nova matéria"><button class="btn" data-as>Adicionar</button></div><button class="btn p" data-ss>Salvar matérias</button></div></div>
+ <div class="g2" style="margin-top:18px"><div class="card grid" style="gap:10px;align-content:start"><h3>Áreas da vida</h3><p class="mute" style="margin:0">Usadas em tarefas, metas, calendário e vision board.</p><div class="grid" style="gap:8px" data-areas></div><div class="row" style="flex-wrap:nowrap"><input data-na placeholder="Nova área" aria-label="Nova área"><input type="color" data-nc value="#8f3b4f" style="width:56px;padding:4px;flex:none" aria-label="Cor"><button class="btn" data-aa>Adicionar</button></div><button class="btn p" data-sa>Salvar áreas</button></div>
+ <div class="card grid" style="gap:10px;align-content:start"><h3>Minhas frases</h3><p class="mute" style="margin:0">Entram no rodízio da frase do dia, junto com as frases de cientistas e filósofos.</p><div class="grid" style="gap:8px" data-qs></div><input data-qt placeholder="Frase" aria-label="Nova frase"><input data-qa placeholder="Autor (opcional)" aria-label="Autor"><button class="btn" data-aq>Adicionar frase</button></div></div>
+ <div class="card" style="margin-top:18px;display:grid;gap:14px"><div><h3>Dados e backup</h3><p class="mute" style="margin:6px 0 0" data-where></p></div>
+ <div class="g3" style="gap:12px">
+  <div class="li" style="display:grid;gap:8px;align-content:start"><b>Exportar backup</b><span class="mute">Baixa um arquivo .json com tudo o que você cadastrou.</span><div class="row"><button class="btn p s" data-exp>Baixar arquivo</button><button class="btn g s" data-copy>Copiar texto</button></div></div>
+  <div class="li" style="display:grid;gap:8px;align-content:start"><b>Importar backup</b><span class="mute">Escolha um arquivo exportado daqui.</span><input type="file" accept=".json,application/json" data-imp aria-label="Arquivo de backup"></div>
+  <div class="li" style="display:grid;gap:8px;align-content:start"><b>Restaurar estado anterior</b><span class="mute" data-safe></span><button class="btn g s" data-rest>Restaurar</button></div>
+  <div class="li" style="display:grid;gap:8px;align-content:start"><b>Limpar todos os dados</b><span class="mute">Apaga tudo e volta às metas padrão. Antes, uma cópia é guardada neste aparelho.</span><button class="btn s" data-clear style="background:var(--bad);color:#fff">Limpar dados</button></div>
+ </div><p class="mute" style="margin:0">As fotos ficam guardadas na sua conta. O backup leva as referências delas, então funciona dentro da sua conta Claude.</p></div></div>`,
+ mount(el){
+  let dS, dA;
+  const draw = () => {
+   el.querySelector('[data-subs]').innerHTML = dS.map((s, i) => `<div class="row" style="flex-wrap:nowrap;align-items:center"><input type="color" value="${esc(s.c)}" data-i="${i}" data-k="c" style="width:44px;padding:3px;flex:none" aria-label="Cor de ${esc(s.n)}"><span style="flex:1">${esc(s.n)}</span><input type="number" min="0" step="0.5" value="${+s.h}" data-i="${i}" data-k="h" style="width:76px;flex:none" aria-label="Horas por semana de ${esc(s.n)}"><label class="row" style="align-items:center;gap:4px;flex:none;font-size:13px"><input type="checkbox" class="chk" data-i="${i}" data-k="p"${s.p ? ' checked' : ''}>foco</label><button class="ib" data-rs="${i}" aria-label="Remover ${esc(s.n)}">${ic('x')}</button></div>`).join('');
+   el.querySelector('[data-areas]').innerHTML = dA.map((a, i) => `<div class="row" style="flex-wrap:nowrap;align-items:center"><input type="color" value="${esc(a.c)}" data-ai="${i}" style="width:44px;padding:3px;flex:none" aria-label="Cor de ${esc(a.n)}"><span style="flex:1">${esc(a.n)}</span><button class="ib" data-ra="${i}" aria-label="Remover ${esc(a.n)}">${ic('x')}</button></div>`).join('');
+   el.querySelector('[data-qs]').innerHTML = (S.settings.quotes || []).map((q, i) => `<div class="li" style="padding:8px 10px"><span class="t"><i>“${esc(q.t)}”</i> <span class="mute">${esc(q.a || '')}</span></span><button class="ib" data-rq="${i}" aria-label="Remover frase">${ic('x')}</button></div>`).join('') || '<span class="mute">Nenhuma frase sua ainda.</span>';
+  };
+  this.reset = () => { dS = structuredClone(S.settings.subs); dA = structuredClone(S.settings.areas); const f = el.querySelector('[data-f1]'); f.prova.value = S.settings.prova; DS.forEach((d, i) => f['d' + i].value = +S.settings.metaDia[i] || 0); f.q.value = S.settings.metaQ; draw(); };
+  this.reset();
+  el.querySelector('[data-f1]').onsubmit = e => { e.preventDefault(); const f = e.target; S.settings.prova = f.prova.value || DEF.prova; S.settings.metaDia = DS.map((d, i) => +f['d' + i].value || 0); S.settings.metaQ = +f.q.value || 0; saveSettings('Metas salvas'); };
+  el.querySelector('[data-subs]').oninput = e => { const i = e.target.dataset.i, k = e.target.dataset.k; if (i == null) return; dS[i][k] = k === 'p' ? e.target.checked : k === 'h' ? +e.target.value : e.target.value; };
+  el.querySelector('[data-subs]').onclick = e => { const b = e.target.closest('[data-rs]'); if (b){ dS.splice(+b.dataset.rs, 1); draw(); } };
+  el.querySelector('[data-as]').onclick = () => { const n = el.querySelector('[data-ns]').value.trim(); if (n && !dS.some(s => s.n === n)){ dS.push({n, h:1, p:false, c:'#8f3b4f'}); el.querySelector('[data-ns]').value = ''; draw(); } };
+  el.querySelector('[data-ss]').onclick = () => { S.settings.subs = dS.filter(s => s.n); saveSettings('Matérias salvas'); };
+  el.querySelector('[data-areas]').oninput = e => { const i = e.target.dataset.ai; if (i != null) dA[i].c = e.target.value; };
+  el.querySelector('[data-areas]').onclick = e => { const b = e.target.closest('[data-ra]'); if (b){ dA.splice(+b.dataset.ra, 1); draw(); } };
+  el.querySelector('[data-aa]').onclick = () => { const n = el.querySelector('[data-na]').value.trim(); if (n && !dA.some(a => a.n === n)){ dA.push({n, c: el.querySelector('[data-nc]').value}); el.querySelector('[data-na]').value = ''; draw(); } };
+  el.querySelector('[data-sa]').onclick = () => { if (!dA.length){ toast('Deixe pelo menos uma área.'); return; } S.settings.areas = dA; saveSettings('Áreas salvas'); };
+  el.querySelector('[data-aq]').onclick = () => { const t = el.querySelector('[data-qt]').value.trim(); if (!t) return; S.settings.quotes = [...(S.settings.quotes || []), {t, a: el.querySelector('[data-qa]').value.trim()}]; el.querySelector('[data-qt]').value = ''; el.querySelector('[data-qa]').value = ''; saveSettings('Frase adicionada'); draw(); };
+  el.querySelector('[data-exp]').onclick = exportBackup;
+  el.querySelector('[data-copy]').onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(snapshotData())); toast('Backup copiado. Cole num arquivo de texto para guardar.'); } catch(e){ toast('O navegador não deixou copiar.'); } };
+  el.querySelector('[data-imp]').onchange = async e => { const file = e.target.files[0]; e.target.value = ''; if (!file) return; let obj; try { obj = JSON.parse(await file.text()); } catch(err){ toast('Esse arquivo não é um backup válido.'); return; } const v = validBackup(obj); if (!v){ toast('Esse arquivo não é um backup da Minha central.'); return; }
+   const n = COLS.reduce((t, c) => t + v.data[c].length, 0);
+   openDlg(`<h3>Importar backup</h3><p>O arquivo tem ${n} itens, de ${esc(new Date(v.exportedAt || Date.now()).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'}))}.</p><label class="f">Como importar<select name="mode"><option value="merge">Juntar com o que já tenho (itens iguais são atualizados)</option><option value="replace">Substituir tudo pelo backup</option></select></label><p class="mute" style="margin:0">Antes, guardo uma cópia do estado atual neste aparelho, para você poder restaurar.</p><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Importar</button></div>`, f => { const mode = f.mode.value; withSafety(() => writeAll(v, mode, 'Backup importado')); });
+  };
+  el.querySelector('[data-rest]').onclick = () => { const sf = readSafety(); if (!sf) return; openDlg(`<h3>Restaurar estado anterior?</h3><p>Seus dados atuais serão substituídos pela cópia de ${esc(new Date(sf.exportedAt).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'}))}.</p><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Restaurar</button></div>`, () => { writeAll(validBackup(sf), 'replace', 'Dados restaurados'); }); };
+  el.querySelector('[data-clear]').onclick = () => openDlg(`<h3>Limpar todos os dados?</h3><p>Isso apaga tarefas, metas, estudos, questões, redações, livros e tudo mais, e volta às metas padrão. Para confirmar, digite <b>APAGAR</b>.</p><input name="c" autocomplete="off" aria-label="Digite APAGAR"><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn" style="background:var(--bad);color:#fff">Apagar tudo</button></div>`, f => { if (f.c.value.trim().toUpperCase() !== 'APAGAR'){ toast('Digite APAGAR para confirmar.'); return false; } withSafety(() => writeAll({settings: structuredClone(DEF), data: Object.fromEntries(COLS.map(c => [c, []]))}, 'replace', 'Dados apagados')); });
+  this.backup(el);
+  el.querySelector('[data-qs]').onclick = e => { const b = e.target.closest('[data-rq]'); if (b) confirmDel(S.settings.quotes[+b.dataset.rq].t, () => { S.settings.quotes = S.settings.quotes.filter((q, i) => i !== +b.dataset.rq); saveSettings(); draw(); }); };
+ },
+ backup(el){
+  el.querySelector('[data-where]').textContent = local ? 'Os dados ficam salvos neste aparelho, dentro do navegador. Exporte um backup toda semana e guarde em Arquivos ou no iCloud Drive: se o navegador apagar os dados do site, você restaura importando o arquivo.' : 'Seus dados ficam salvos na sua conta Claude e também em uma cópia neste aparelho. Abra o mesmo link logada na mesma conta, no notebook ou no iPad, e tudo aparece igual.';
+  const sf = readSafety(); el.querySelector('[data-safe]').textContent = sf ? 'Volta ao que havia antes da última importação ou limpeza (' + new Date(sf.exportedAt).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'}) + ').' : 'Nenhuma cópia anterior guardada neste aparelho ainda.';
+  el.querySelector('[data-rest]').disabled = !sf;
+ },
+ update(el){ this.backup(el); if (!el.contains(document.activeElement) && this.reset) this.reset(); }
+};
+
+/* =============== BACKUP & CACHE =============== */
+const SKEY = 'minha-central-safety', CKEY = 'minha-central-cache';
+const snapshotData = () => ({app:'minha-central', v:1, exportedAt:new Date().toISOString(), settings:S.settings, data:Object.fromEntries(COLS.map(c => [c, S[c]]))});
+function readSafety(){ try { return JSON.parse(localStorage.getItem(SKEY) || 'null'); } catch(e){ return null; } }
+function validBackup(o){
+ if (!o || o.app !== 'minha-central' || typeof o.data !== 'object') return null;
+ const okId = x => typeof x === 'string' && /^[A-Za-z0-9_-]{1,64}$/.test(x);
+ const data = {}; COLS.forEach(c => data[c] = Array.isArray(o.data[c]) ? o.data[c].filter(x => x && typeof x === 'object' && okId(x.id)) : []);
+ return {settings: o.settings && typeof o.settings === 'object' ? o.settings : null, data, exportedAt:o.exportedAt};
+}
+function withSafety(fn){
+ try { localStorage.setItem(SKEY, JSON.stringify(snapshotData())); fn(); }
+ catch(e){ openDlg(`<h3>Sem espaço para a cópia de segurança</h3><p>Não consegui guardar a cópia do estado atual neste aparelho. Recomendo baixar um backup antes de continuar.</p><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Continuar mesmo assim</button></div>`, () => { fn(); }); }
+}
+let busy = false;
+async function writeAll(v, mode, msg){
+ if (busy) return; busy = true;
+ const st = $('#status'), old = st.textContent;
+ try {
+  if (local){
+   COLS.forEach(c => { if (mode === 'replace') S[c] = structuredClone(v.data[c]); else { const m = new Map(S[c].map(x => [x.id, x])); v.data[c].forEach(x => m.set(x.id, structuredClone(x))); S[c] = [...m.values()]; } });
+   if (v.settings && (mode === 'replace' || !S.settings)) S.settings = mergeSet(v.settings);
+   saveLocal(); applyPal(); drawSide(); refresh(); toast(msg); return;
+  }
+  const jobs = [];
+  COLS.forEach(c => {
+   const keep = new Set(v.data[c].map(x => x.id));
+   if (mode === 'replace') S[c].forEach(x => { if (!keep.has(x.id)) jobs.push(() => db.doc(base + '/lists/' + c + '/' + x.id).delete()); });
+   v.data[c].forEach(x => { const {id, ...d} = x; jobs.push(() => db.doc(base + '/lists/' + c + '/' + id).set(JSON.parse(JSON.stringify(d)))); });
+  });
+  if (v.settings && mode === 'replace') jobs.push(() => db.doc(base + '/settings').set(JSON.parse(JSON.stringify(mergeSet(v.settings)))));
+  let done = 0, fail = 0;
+  for (const j of jobs){ try { await j(); } catch(e){ fail++; } done++; if (done % 5 === 0) st.textContent = `Salvando ${done} de ${jobs.length}…`; }
+  if (v.settings && mode === 'replace'){ S.settings = mergeSet(v.settings); applyPal(); }
+  st.textContent = old; toast(fail ? `${msg}, mas ${fail} itens falharam. Tente de novo.` : msg); refresh();
+ } finally { busy = false; }
+}
+async function exportBackup(){
+ const json = JSON.stringify(snapshotData(), null, 1), name = 'minha-central-backup-' + today() + '.json';
+ let dl = null; try { dl = await claude.use('downloads'); } catch(e){}
+ if (dl){ try { await dl.save({filename:name, data:json}); toast('Backup pronto'); return; } catch(e){ toast('O download foi cancelado.'); return; } }
+ if (!window.claude){ const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([json], {type:'application/json'})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000); toast('Backup salvo em Arquivos/Downloads'); return; }
+ try { await navigator.clipboard.writeText(json); toast('Download indisponível aqui: copiei o backup como texto.'); } catch(e){ toast('Não consegui baixar nem copiar o backup.'); }
+}
+let cacheT;
+function cacheSave(){ if (local || !base) return; clearTimeout(cacheT); cacheT = setTimeout(() => { try { localStorage.setItem(CKEY, JSON.stringify({base, at:Date.now(), ...snapshotData()})); } catch(e){} }, 800); }
+function cacheLoad(){ try { const c = JSON.parse(localStorage.getItem(CKEY) || 'null'); if (!c || c.app !== 'minha-central') return null; return c; } catch(e){ return null; } }
+
+/* =============== SIDEBAR =============== */
+function counter(key){
+ const td = today();
+ if (key === 'tarefas') return S.tasks.filter(x => !x.done && x.due && x.due <= td).length || '';
+ if (key === 'metas') return S.goals.filter(g => !g.done && goalPct(g) < 1).length || '';
+ if (key === 'questoes') return S.questions.filter(q => !q.reviewed && q.review && q.review <= td).length || '';
+ if (key === 'leitura') return S.books.filter(b => b.status === 'lendo').length || '';
+ if (key === 'calendario') return S.events.filter(e => e.date === td && !e.done).length || '';
+ if (key.startsWith('dep-')) return S.tasks.filter(x => x.dep === key && !x.done).length || '';
+ return '';
+}
+function drawSide(){
+ const nav = S.settings.nav, cur = curKey();
+ $('#yrLabel').textContent = S.settings.year;
+ $('#customizeTxt').textContent = customizing ? 'Concluir personalização' : 'Personalizar barra';
+ $$('.pal').forEach(p => p.classList.toggle('on', p.dataset.pal === (S.settings.pal || 'rose')));
+ $('#navTree').innerHTML = nav.map((g, gi) => {
+  if (g.hidden && !customizing) return '';
+  const items = g.items.map((it, ii) => {
+   if (it.hidden && !customizing) return '';
+   if (customizing) return `<div class="edit-row${it.hidden ? ' nv hid' : ''}" style="padding:2px 0"><button class="ib" data-ip="${gi}.${ii}" aria-label="Trocar ícone">${ic(it.icon)}</button><input value="${esc(it.name)}" data-rn="${gi}.${ii}" aria-label="Nome"><button class="ib" data-mv="${gi}.${ii}.-1" aria-label="Subir">${ic('up')}</button><button class="ib" data-mv="${gi}.${ii}.1" aria-label="Descer">${ic('down')}</button><button class="ib" data-hd="${gi}.${ii}" aria-label="${it.hidden ? 'Mostrar' : 'Ocultar'}">${ic(it.hidden ? 'eyeoff' : 'eye')}</button>${it.key.startsWith('dep-') ? `<button class="ib" data-rm="${gi}.${ii}" aria-label="Apagar departamento">${ic('trash')}</button>` : ''}</div>${iconFor === gi + '.' + ii ? `<div class="iconpick">${ICON_CHOICES.map(n => `<button class="ib" data-pick="${n}" aria-label="${n}">${ic(n)}</button>`).join('')}</div>` : ''}`;
+   const c = counter(it.key);
+   return `<a class="nv${it.key === cur ? ' on' : ''}" href="#${esc(it.key)}">${ic(it.icon)}<span class="nm">${esc(it.name)}</span>${c ? `<span class="cnt">${c}</span>` : ''}</a>`;
+  }).join('');
+  const head = customizing
+   ? `<div class="edit-row"><input value="${esc(g.name)}" data-gn="${gi}" aria-label="Nome da categoria"><button class="ib" data-gm="${gi}.-1" aria-label="Subir categoria">${ic('up')}</button><button class="ib" data-gm="${gi}.1" aria-label="Descer categoria">${ic('down')}</button><button class="ib" data-gh="${gi}" aria-label="${g.hidden ? 'Mostrar' : 'Ocultar'} categoria">${ic(g.hidden ? 'eyeoff' : 'eye')}</button>${!g.items.length ? `<button class="ib" data-gr="${gi}" aria-label="Apagar categoria">${ic('trash')}</button>` : ''}</div>`
+   : `<button class="gh${g.open !== false ? ' open' : ''}" data-tg="${gi}" aria-expanded="${g.open !== false}">${ic('chev', 'cv')}<span style="flex:1">${esc(g.name)}</span></button>`;
+  return `<div class="grp" style="${g.hidden ? 'opacity:.5' : ''}">${head}<div class="gitems" ${g.open === false && !customizing ? 'hidden' : ''}>${items}</div></div>`;
+ }).join('');
+ $('#addDepBox').innerHTML = customizing ? `<div class="grid" style="gap:6px"><div class="row" style="flex-wrap:nowrap"><input id="ndName" placeholder="Novo departamento" style="min-height:38px;font-size:14px" aria-label="Nome do novo departamento"><select id="ndGrp" style="width:110px;min-height:38px;font-size:14px" aria-label="Categoria">${nav.map((g, i) => `<option value="${i}">${esc(g.name)}</option>`).join('')}</select></div><div class="row"><button class="btn s p" id="ndAdd">${ic('plus')}Departamento</button><button class="btn s g" id="ngAdd">${ic('plus')}Categoria</button><button class="btn s g" id="navReset">Restaurar</button></div></div>` : '';
+ $('#navAjustes').classList.toggle('on', cur === 'ajustes');
+}
+const NC = () => S.settings.nav;
+$('#navTree').addEventListener('click', e => {
+ const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+ if (d.tg != null){ const g = NC()[+d.tg]; g.open = g.open === false; saveSettings(); return; }
+ if (d.ip){ iconFor = iconFor === d.ip ? null : d.ip; drawSide(); return; }
+ if (d.pick){ const [gi, ii] = iconFor.split('.').map(Number); NC()[gi].items[ii].icon = d.pick; iconFor = null; saveSettings(); return; }
+ if (d.mv){ const [gi, ii, dir] = d.mv.split('.').map(Number), arr = NC()[gi].items, j = ii + dir; if (j >= 0 && j < arr.length){ [arr[ii], arr[j]] = [arr[j], arr[ii]]; } else { const gj = gi + dir; if (gj >= 0 && gj < NC().length){ const [it] = arr.splice(ii, 1); dir < 0 ? NC()[gj].items.push(it) : NC()[gj].items.unshift(it); } } saveSettings(); return; }
+ if (d.hd){ const [gi, ii] = d.hd.split('.').map(Number), it = NC()[gi].items[ii]; it.hidden = !it.hidden; saveSettings(); return; }
+ if (d.rm){ const [gi, ii] = d.rm.split('.').map(Number), it = NC()[gi].items[ii]; confirmDel(`o departamento ${it.name} (as tarefas e metas dele continuam salvas)`, () => { NC()[gi].items.splice(ii, 1); saveSettings(); if (curKey() === it.key) location.hash = 'dashboard'; }); return; }
+ if (d.gm){ const [gi, dir] = d.gm.split('.').map(Number), j = gi + dir; if (j >= 0 && j < NC().length){ [NC()[gi], NC()[j]] = [NC()[j], NC()[gi]]; saveSettings(); } return; }
+ if (d.gh != null){ const g = NC()[+d.gh]; g.hidden = !g.hidden; saveSettings(); return; }
+ if (d.gr != null){ confirmDel('a categoria ' + NC()[+d.gr].name, () => { NC().splice(+d.gr, 1); saveSettings(); }); return; }
+});
+$('#navTree').addEventListener('change', e => {
+ const d = e.target.dataset;
+ if (d.rn){ const [gi, ii] = d.rn.split('.').map(Number), v = e.target.value.trim(); if (v){ NC()[gi].items[ii].name = v; saveSettings(); } }
+ if (d.gn != null){ const v = e.target.value.trim(); if (v){ NC()[+d.gn].name = v; saveSettings(); } }
+});
+$('#addDepBox').addEventListener('click', e => {
+ if (e.target.closest('#ndAdd')){ const n = $('#ndName').value.trim(); if (!n){ toast('Dê um nome ao departamento.'); return; } const key = 'dep-' + uid(); NC()[+$('#ndGrp').value].items.push({key, name:n, icon:'folder'}); saveSettings('Departamento criado'); }
+ if (e.target.closest('#ngAdd')) openDlg(`<h3>Nova categoria</h3><label class="f">Nome<input name="n" required placeholder="Ex.: Saúde e bem-estar"></label><div class="row" style="justify-content:end"><button type="button" class="btn g" data-close>Cancelar</button><button class="btn p">Criar</button></div>`, f => { NC().push({id:'g-' + uid(), name:f.n.value.trim(), open:true, items:[]}); saveSettings('Categoria criada'); });
+ if (e.target.closest('#navReset')) confirmDel('a organização da barra e voltar ao padrão (departamentos criados saem da barra)', () => { S.settings.nav = structuredClone(NAV0); saveSettings('Barra restaurada'); });
+});
+$('#customize').onclick = () => { customizing = !customizing; iconFor = null; drawSide(); };
+$$('.pal').forEach(p => p.onclick = () => { S.settings.pal = p.dataset.pal; saveSettings(); });
+$('#yrPrev').onclick = () => { S.settings.year = +S.settings.year - 1; saveSettings(); };
+$('#yrNext').onclick = () => { S.settings.year = +S.settings.year + 1; saveSettings(); };
+function applyPal(){ document.documentElement.dataset.pal = S.settings.pal || 'rose'; }
+const side = $('#side'), scrim = $('#scrim');
+const closeSide = () => { side.classList.remove('open'); scrim.classList.remove('on'); };
+$('#menuBtn').onclick = () => { side.classList.add('open'); scrim.classList.add('on'); };
+scrim.onclick = closeSide;
+side.addEventListener('click', e => { if (e.target.closest('a.nv')) closeSide(); });
+
+/* =============== SEARCH =============== */
+function searchAll(q){
+ const norm = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+ q = norm(q).trim(); if (q.length < 2) return [];
+ const hit = (...xs) => xs.some(x => norm(x).includes(q)), R = [];
+ S.tasks.forEach(x => hit(x.title, x.note) && R.push(['Tarefa', x.title, x.due ? fmtD(x.due) : '', x.dep && navItem(x.dep) ? x.dep : 'tarefas', x.id, 'tasks']));
+ S.goals.forEach(x => hit(x.title) && R.push(['Meta', x.title, Math.round(goalPct(x) * 100) + '%', x.dep && navItem(x.dep) ? x.dep : 'metas', x.id]));
+ S.events.forEach(x => hit(x.title) && R.push(['Agenda', x.title, fmtD(x.date), 'calendario', x.id, 'ev', x.date]));
+ S.books.forEach(x => hit(x.title, x.author, x.notes) && R.push(['Livro', x.title, x.author, 'leitura', x.id]));
+ S.questions.forEach(x => hit(x.topic, x.text, x.ans, x.sub, x.src) && R.push(['Questão', x.topic || x.sub, x.sub, 'questoes', x.id]));
+ S.essays.forEach(x => hit(x.tema, x.general) && R.push(['Redação', x.tema, fmtD(x.date), 'redacao', x.id, 'red', 'redacoes']));
+ S.repertorios.forEach(x => hit(x.title, x.text, x.src) && R.push(['Repertório', x.title, S.eixos.find(e => e.id === x.eixo)?.name, 'redacao', x.id, 'rep', x.eixo]));
+ S.eixos.forEach(x => hit(x.name) && R.push(['Eixo temático', x.name, '', 'redacao', null, 'rep', x.id]));
+ S.feynman.forEach(x => hit(x.title, x.exp, x.fin) && R.push(['Feynman', x.title, x.sub, 'feynman', x.id]));
+ S.vision.forEach(x => hit(x.title, x.text) && R.push(['Vision board', x.title, x.area, 'vision', x.id]));
+ S.logs.forEach(x => hit(x.note) && x.note !== 'Cronômetro' && R.push(['Estudo', x.note, x.sub + ' · ' + fmtD(x.date), 'estudos', x.id, 'log', x.date]));
+ S.months.forEach(m => (m.focus || []).forEach(f => hit(f) && R.push(['Prioridade do mês', f, MESES[+m.id.slice(5) - 1] + ' ' + m.id.slice(0, 4), 'anual', null, 'yr', m.id.slice(0, 4)])));
+ S.settings.nav.flatMap(g => g.items).forEach(i => hit(i.name) && R.push(['Página', i.name, '', i.key, null]));
+ return R.slice(0, 40);
+}
+let lastRes = [];
+$('#q').addEventListener('input', e => {
+ const r = lastRes = searchAll(e.target.value), box = $('#sres');
+ if (!e.target.value.trim()){ box.hidden = true; return; }
+ box.hidden = false;
+ box.innerHTML = r.length ? r.map((x, i) => `<button data-r="${i}"><span style="flex:1"><small>${esc(x[0])}</small>${esc(x[1])}${x[2] ? ` <small style="display:inline">· ${esc(x[2])}</small>` : ''}</span></button>`).join('') : '<p class="mute" style="padding:8px 10px;margin:0">Nada encontrado.</p>';
+});
+$('#q').addEventListener('keydown', e => { if (e.key === 'Escape'){ e.target.value = ''; $('#sres').hidden = true; } if (e.key === 'ArrowDown'){ e.preventDefault(); $('#sres button')?.focus(); } });
+$('#sres').addEventListener('keydown', e => { if (e.key === 'ArrowDown'){ e.preventDefault(); document.activeElement.nextElementSibling?.focus(); } if (e.key === 'ArrowUp'){ e.preventDefault(); (document.activeElement.previousElementSibling || $('#q')).focus(); } });
+$('#sres').addEventListener('click', e => {
+ const b = e.target.closest('[data-r]'); if (!b) return; const [, , , page, id, kind, extra] = lastRes[+b.dataset.r];
+ if (kind === 'ev'){ ui.selDay = extra; const d = parse(extra); ui.calY = d.getFullYear(); ui.calM = d.getMonth(); }
+ if (kind === 'red') ui.redTab = 'redacoes';
+ if (kind === 'rep'){ ui.redTab = 'repertorios'; ui.eixo = extra; }
+ if (kind === 'log') ui.logDay = extra;
+ if (kind === 'yr'){ S.settings.year = +extra; drawSide(); }
+ if (page === 'tarefas') ui.taskF = getDoc('tasks', id)?.done ? 'concluidas' : 'abertas';
+ if (page === 'questoes') ui.qF = {sub:'', diff:'', why:'', st:''};
+ if (page === 'leitura') ui.bookF = 'todos';
+ $('#sres').hidden = true; $('#q').value = ''; closeSide();
+ pendingFlash = id; if (location.hash === '#' + page) route(); else location.hash = page;
+});
+document.addEventListener('click', e => { if (!e.target.closest('.srch')) $('#sres').hidden = true; });
+let pendingFlash = null;
+
+/* =============== ROUTER =============== */
+let curPage = null, curEl = null;
+const BUILTIN = ['dashboard','calendario','tarefas','metas','roda','anual','estudos','evolucao','questoes','redacao','feynman','leitura','vision','ajustes'];
+function curKey(){ const h = decodeURIComponent(location.hash.slice(1)); return BUILTIN.includes(h) || (h.startsWith('dep-') && navItem(h)) ? h : 'dashboard'; }
+function route(){
+ const k = curKey(); curPage = k.startsWith('dep-') ? depPage(k) : P[k]; curPage._key = k;
+ const m = $('#main'); m.innerHTML = curPage.shell(); curEl = m.firstElementChild;
+ curPage.mount?.(curEl); curPage.update(curEl);
+ document.title = curPage.title + ' · Minha central'; $('#topTitle').textContent = curPage.title;
+ drawSide(); window.scrollTo({top:0, behavior:'instant'});
+ doFlash();
+}
+function doFlash(){ if (!pendingFlash) return; const el = curEl?.querySelector(`[data-id="${CSS.escape(pendingFlash)}"]`); if (el){ el.scrollIntoView({block:'center', behavior:'smooth'}); el.classList.add('flash'); } pendingFlash = null; }
+function refresh(){
+ if (!curPage) return;
+ if (curKey() !== curPage._key) return route();
+ try { curPage.update(curEl); } catch(err){ console.error(err); }
+ drawSide(); cacheSave();
+}
+addEventListener('hashchange', route);
+
+/* =============== BOOT =============== */
+let fromCache = null;
+{ const c = cacheLoad(); if (c){ const v = validBackup(c); if (v){ COLS.forEach(k => S[k] = v.data[k]); if (v.settings) S.settings = mergeSet(v.settings); fromCache = c.base; $('#status').textContent = 'Mostrando a cópia salva neste aparelho enquanto conecta…'; } } }
+applyPal(); route();
+(async () => {
+ const timer = setTimeout(() => { if (!db && !local) $('#status').textContent = 'Ainda conectando… seus dados aparecem assim que carregarem.'; }, 10000);
+ try {
+  if (!window.claude?.use) throw 0;
+  const [d, u, as] = await Promise.all([claude.use('db'), claude.use('user'), claude.use('assets')]);
+  const id = u ? await u.id() : null;
+  if (d && id){
+   db = d; assets = as; base = 'data/users/' + id;
+   if (fromCache && fromCache !== base){ COLS.forEach(k => S[k] = []); S.settings = structuredClone(DEF); refresh(); }
+   $('#status').textContent = 'Salvo na sua conta. Abre igual no celular e no computador.';
+   COLS.forEach(col => db.collection(base + '/lists/' + col).onSnapshot(snap => { clearTimeout(timer); S[col] = snap.docs.map(x => ({id:x.id, ...x.data()})); refresh(); }, () => { $('#status').textContent = 'Não consegui carregar uma parte dos dados. Recarregue a página.'; }));
+   db.doc(base + '/settings').onSnapshot(snap => { if (snap.exists){ S.settings = mergeSet(snap.data()); applyPal(); refresh(); } }, () => {});
+   return;
+  }
+ } catch(e){}
+ clearTimeout(timer); local = true; if (fromCache){ COLS.forEach(k => S[k] = []); S.settings = structuredClone(DEF); } await loadLocal(); applyPal(); refresh(); try { navigator.storage?.persist?.(); } catch(e){}
+ $('#status').textContent = 'Salvo neste aparelho. Exporte um backup de vez em quando.';
+})();
+}
+</script>
+</body>
+</html>
